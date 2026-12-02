@@ -1,0 +1,660 @@
+已从选区生成路径（	已從選取範圍產生路徑（	Path made from selection (
+已停止录制「	已停止錄製「	Stopped recording "
+已关闭。开启后，已连接的 AI 软件就可以调用像素工坊的功能；AI 的每一步操作都可以撤销。	已關閉。開啟後，已連線的 AI 軟體就可以呼叫像素工坊的功能；AI 的每一步操作都可以還原。	Off. When on, connected AI apps can use PixelWorks; every AI step can be undone.
+已写入配置。请	已寫入設定。請	Configuration written. Please
+已取消内容识别填充	已取消內容感知填滿	Content-Aware Fill cancelled
+已合并拷贝	已拷貝合併	Copied merged
+已复制	已拷貝	Copied
+已存储：	已儲存：	Saved:
+已定义图案	已定義圖樣	Pattern defined
+已导出	已轉存	Exported
+已导出 PDF（	已轉存 PDF（	Exported PDF (
+已导出 PSD	已轉存 PSD	Exported PSD
+已导出 SVG（	已轉存 SVG（	Exported SVG (
+已导出图标（	已轉存圖示（	Exported icon (
+已导出选区	已轉存選取範圍	Selection exported
+已开启。只接受本机的连接，并且需要随机密钥，局域网内的其他电脑无法访问。	已開啟。只接受本機的連線，並且需要隨機金鑰，區域網路內的其他電腦無法存取。	On. Only local connections with a random key are accepted; other computers on the network can't connect.
+已恢复	已復原	Restored
+已拷贝	已拷貝	Copied
+已拷贝图层样式	已拷貝圖層樣式	Layer style copied
+已移除	已移除	Removed
+已设置仿制源点	已設定仿製來源	Clone source set
+已连接	已連線	Connected
+已选	已選取	selected
+帮助	說明	Help
+平均值	平均	Average
+平滑…	平滑…	Smooth…
+平滑选区	平滑選取範圍	Smooth Selection
+平移　/ 缩放	平移　/ 縮放	Pan / Zoom
+平面坐标 → 极坐标	矩形到旋轉效應	Rectangular to Polar
+应用	套用	Apply
+应用图层蒙版	套用圖層遮色片	Apply Layer Mask
+底对齐	底部對齊	Align Bottom Edges
+底边	底部	Bottom Edges
+建立选区	建立選取範圍	Make Selection
+开	開	on
+开始录制	開始錄製	Start Recording
+开始录制到「	開始錄製到「	Recording into "
+开始录制到选中的动作	開始錄製到選取的動作	Start recording into the selected action
+强光	實光	Hard Light
+强度	強度	Strength
+当前图层不在组中	目前圖層不在群組中	The current layer is not in a group
+当前图层不需要栅格化	目前圖層不需要點陣化	The current layer doesn't need rasterizing
+当前图层为空	目前圖層是空的	The current layer is empty
+当前图层已锁定	目前圖層已鎖定	The current layer is locked
+当前图层已隐藏，无法编辑	目前圖層已隱藏，無法編輯	The current layer is hidden and can't be edited
+当前图层没有图层样式	目前圖層沒有圖層樣式	The current layer has no layer style
+当前图层（裁掉透明边）	目前圖層（裁掉透明邊）	Current layer (trim transparent edges)
+当前没有选区	目前沒有選取範圍	There is no selection
+当前没有选区，无法反选	目前沒有選取範圍，無法反轉	There is no selection to invert
+当前选中的是图层组，请选择一个图层	目前選取的是圖層群組，請選取一個圖層	A group is selected — please select a layer
+当前选中的路径	目前選取的路徑	Selected path
+形状	形狀	Shape
+形状工具	形狀工具	Shape Tool
+彩色半调	彩色網屏	Color Halftone
+彩色半调…	彩色網屏…	Color Halftone…
+径向	放射狀	Radial
+径向模糊…	放射狀模糊…	Radial Blur…
+径向模糊（缩放）	放射狀模糊（縮放）	Radial Blur (Zoom)
+微软雅黑	微軟雅黑	Microsoft YaHei
+心形	心形	Heart
+快速导出为 PNG	快速轉存為 PNG	Quick Export as PNG
+快速蒙版	快速遮色片	Quick Mask
+快速蒙版模式下不可用	快速遮色片模式下無法使用	Not available in Quick Mask mode
+快速蒙版：黑色绘画 = 取消选择，白色绘画 = 选择；按 Q 退出	快速遮色片：黑色繪圖 = 取消選取，白色繪圖 = 選取；按 Q 結束	Quick Mask: paint black to deselect, white to select; press Q to exit
+怀旧	懷舊	Sepia
+恢复未存储的文档	復原未儲存的文件	Recover Unsaved Documents
+恢复的文档	復原的文件	Recovered document
+成功	成功	OK
+截图	截圖	Screenshot
+所有可见图层（合并）	所有可見圖層（合併）	All visible layers (merged)
+所有图层	所有圖層	All layers
+所有打开的文档各占一页（共	所有開啟的文件各佔一頁（共	One page per open document (
+所有支持的文件	所有支援的檔案	All supported files
+所选图层	所選圖層	Selected Layers
+所选图层中没有可合并的像素	所選圖層中沒有可合併的像素	The selected layers have no pixels to merge
+所选图层已锁定	所選圖層已鎖定	The selected layers are locked
+所选图层已锁定，无法对齐	所選圖層已鎖定，無法對齊	The selected layers are locked and can't be aligned
+所选图层没有内容，无法对齐	所選圖層沒有內容，無法對齊	The selected layers are empty and can't be aligned
+手动配置	手動設定	Manual setup
+手机竖屏 1080×1920	手機直式 1080×1920	Phone Portrait 1080×1920
+打印	列印	Print
+打印…	列印…	Print…
+打印机默认	印表機預設	Printer default
+打开	開啟	Open
+打开 PSD	開啟 PSD	Open PSD
+打开…	開啟舊檔…	Open…
+打开工程	開啟專案	Open Project
+打开日志文件夹	開啟記錄資料夾	Open Log Folder
+打开的文档：	開啟的文件：	Open documents:
+扩展…	擴張…	Expand…
+扩展选区	擴張選取範圍	Expand Selection
+扩展量	擴張	Expand by
+扩展颜色	擴展顏色	Extend colors
+扭曲	扭曲	Distort
+找不到动作「	找不到動作「	Can't find action "
+找不到命令：	找不到指令：	Command not found:
+找不到图层「	找不到圖層「	Can't find layer "
+找不到效果「	找不到效果「	Can't find effect "
+找不到文档「	找不到文件「	Can't find document "
+找不到菜单项：	找不到選單項目：	Menu item not found:
+抓手 / 缩放（重复按键切换同组工具）	手形 / 縮放顯示（重複按鍵切換同組工具）	Hand / Zoom (press again to cycle related tools)
+抓手工具	手形工具	Hand Tool
+投影	陰影	Drop Shadow
+折回	折回	Wrap Around
+拉直图层	拉直圖層	Straighten Layer
+拖出裁剪框，可超出画布以扩展	拖出裁切框，可超出版面以擴充	Drag a crop box; go past the canvas to extend it
+拖动平移视图	拖移平移檢視	Drag to pan the view
+拖动控制点调整大小，Enter 确认	拖移控制點調整大小，Enter 確認	Drag the handles to resize, Enter to confirm
+拖动测量距离和角度	拖移測量距離和角度	Drag to measure distance and angle
+拖动选区内部可移动选区	拖移選取範圍內部可移動選取範圍	Drag inside the selection to move it
+拷贝	拷貝	copy
+拷贝图层样式	拷貝圖層樣式	Copy Layer Style
+拼合图像	影像平面化	Flatten Image
+按 Enter 或双击确认裁剪，Esc 取消	按 Enter 或按兩下確認裁切，Esc 取消	Press Enter or double-click to crop, Esc to cancel
+按分辨率打印实际尺寸	按解析度列印實際尺寸	Print at actual size by resolution
+按分辨率的实际尺寸（过大时缩小）	按解析度的實際尺寸（過大時縮小）	Actual size by resolution (shrink if too large)
+按右边分布	依右邊均分	Distribute Right Edges
+按屏幕大小缩放	依螢幕大小縮放	Fit on Screen
+按左边分布	依左邊均分	Distribute Left Edges
+按底边分布	依底部均分	Distribute Bottom Edges
+按顶边分布	依頂部均分	Distribute Top Edges
+挤压	內縮和外擠	Pinch
+挤压…	內縮和外擠…	Pinch…
+排列	排列順序	Arrange
+排除	排除	Exclusion
+接下来会打开系统打印对话框，可在其中选择打印机或	接下來會開啟系統列印對話框，可在其中選擇印表機或	Next the system print dialog opens, where you can pick a printer or
+描边	筆畫	Stroke
+描边(背景)	筆畫(背景)	Stroke (background)
+描边…	筆畫…	Stroke…
+描边宽度	筆畫寬度	Stroke width
+描边路径	筆畫路徑	Stroke Path
+描边颜色	筆畫顏色	Stroke color
+播放选中的动作	播放選取的動作	Play the selected action
+操作	操作	Operation
+操作没有执行（可能是图层被锁定或类型不支持）	操作沒有執行（可能是圖層被鎖定或類型不支援）	Nothing happened (the layer may be locked or the wrong type)
+支持图层、蒙版、图层样式、选区、调整、滤镜、变换、文字等。	支援圖層、遮色片、圖層樣式、選取範圍、調整、濾鏡、變形、文字等。	Supports layers, masks, layer styles, selections, adjustments, filters, transforms, text and more.
+收缩…	縮減…	Contract…
+收缩选区	縮減選取範圍	Contract Selection
+收缩量	縮減	Contract by
+放大	放大顯示	Zoom In
+效果只能用在像素图层上，「	效果只能用在像素圖層上，「	Effects only work on pixel layers; "
+散布	散佈	Scatter
+数量	總量	Amount
+整个图像	整個影像	Entire image
+文件	檔案	File
+文件不存在：	檔案不存在：	File not found:
+文件名	檔名	File name
+文件名前缀	檔名前綴	File name prefix
+文件夹不存在：	資料夾不存在：	Folder not found:
+文件已存在：	檔案已存在：	File already exists:
+文件没有打开成功	檔案沒有開啟成功	The file couldn't be opened
+文字	文字	Text
+文字图层	文字圖層	Text Layer
+文字图层在改变画布尺寸后会转为像素	文字圖層在改變版面尺寸後會轉為像素	Text layers become pixels after changing the canvas size
+文字图层已栅格化	文字圖層已點陣化	Text layer rasterized
+文字工具	文字工具	Type Tool
+文档	文件	Document
+文档已切换，内容识别填充的结果没有应用	文件已切換，內容感知填滿的結果沒有套用	The document changed, so the Content-Aware Fill result wasn't applied
+斜	斜體	Italic
+新建	新增	New
+新建…	新增…	New…
+新建动作	新增動作	New Action
+新建动作并开始录制	新增動作並開始錄製	New action and start recording
+新建参考线	新增參考線	New Guide
+新建参考线…	新增參考線…	New Guide…
+新建图层	新增圖層	New Layer
+新建图层 (Ctrl+Shift+Alt+N)	新增圖層 (Ctrl+Shift+Alt+N)	New Layer (Ctrl+Shift+Alt+N)
+新建填充图层	新增填滿圖層	New Fill Layer
+新建文档	新增文件	New Document
+新建文档 (Ctrl+N)	新增文件 (Ctrl+N)	New Document (Ctrl+N)
+新建组	新增群組	New Group
+新建调整图层	新增調整圖層	New Adjustment Layer
+新建路径	新增路徑	New Path
+新建选区	新增選取範圍	New Selection
+新选区	新增選取範圍	New Selection
+方向	方向	Direction
+方形	方形	Square
+方形 1080×1080	正方形 1080×1080	Square 1080×1080
+旋转 180°	旋轉 180°	Rotate 180°
+旋转扭曲	扭轉效果	Twirl
+旋转扭曲…	扭轉效果…	Twirl…
+旋转模糊	迴轉模糊	Spin Blur
+旋转模糊…	迴轉模糊…	Spin Blur…
+旋转画布	旋轉版面	Rotate Canvas
+无损（文件大）	無損（檔案大）	Lossless (larger file)
+无法变换：图层可能为空、被隐藏或被锁定	無法變形：圖層可能是空的、被隱藏或被鎖定	Can't transform: the layer may be empty, hidden or locked
+无法打开文件：	無法開啟檔案：	Can't open file:
+无法打开：	無法開啟：	Can't open:
+无法编辑图层「	無法編輯圖層「	Can't edit layer "
+无法识别的颜色：	無法辨識的顏色：	Unrecognized color:
+日落	日落	Sunset
+明度	明度	Luminosity
+星形	星形	Star
+是否在关闭之前存储对「	關閉之前要儲存對「	Save changes to "
+显示/隐藏（Alt+单击：只显示此图层）	顯示/隱藏（Alt+按一下：只顯示此圖層）	Show/hide (Alt+click: show only this layer)
+显示全部	顯示全部	Reveal All
+显示图层	顯示圖層	Show Layer
+显示选区	顯示選取範圍	Show Selection
+显示额外内容	顯示額外內容	Show Extras
+晶格化	結晶化	Crystallize
+晶格化…	結晶化…	Crystallize…
+暗角	暗角	Vignette
+曝光度	曝光度	Exposure
+曝光度 (×0.01)	曝光度 (×0.01)	Exposure (×0.01)
+曝光度…	曝光度…	Exposure…
+曝光过度	曝光過度	Solarize
+曲线	曲線	Curves
+曲线…	曲線…	Curves…
+更新	更新	Update
+最大值	最大	Maximum
+最大值…	最大…	Maximum…
+最大半径	最大強度	Max radius
+最小值	最小	Minimum
+最小值…	最小…	Minimum…
+最底层无法创建剪贴蒙版	最底層無法建立剪裁遮色片	The bottom layer can't be clipped
+最近打开的文件	最近使用的檔案	Open Recent
+最近的 AI 操作	最近的 AI 操作	Recent AI activity
+有	有	has
+有未存储的更改，仍要退出吗？	有未儲存的變更，仍要結束嗎？	There are unsaved changes. Quit anyway?
+未命名	未命名	Untitled
+未命名-	未命名-	Untitled-
+未检测到	未偵測到	Not found
+未知工具：	未知工具：	Unknown tool:
+未知的客户端	未知的用戶端	Unknown client
+未知的形状：	未知的形狀：	Unknown shape:
+未知的混合模式：	未知的混合模式：	Unknown blend mode:
+未连接	未連線	Not connected
+杂色	雜訊	Noise
+条路径）	條路徑）	paths)
+极坐标	旋轉效應	Polar Coordinates
+极坐标 → 平面坐标	旋轉效應到矩形	Polar to Rectangular
+极坐标…	旋轉效應…	Polar Coordinates…
+柔光	柔光	Soft Light
+查找边缘	找尋邊緣	Find Edges
+栅格化	點陣化	Rasterize
+栅格化图层样式	點陣化圖層樣式	Rasterize Layer Style
+栅格化文字	點陣化文字	Rasterize Type
+标准偏差	標準差	Standard deviation
+标尺	尺標	Rulers
+标尺工具	尺標工具	Ruler Tool
+样式	樣式	Style
+格式	格式	Format
+椭圆	橢圓	Ellipse
+楷体	楷體	KaiTi
+模式	模式	Mode
+模糊	模糊	Blur
+模糊·锐化·涂抹 / 减淡·加深·海绵 / 文字 / 形状	模糊·銳利化·指尖 / 加亮·加深·海綿 / 文字 / 形狀	Blur·Sharpen·Smudge / Dodge·Burn·Sponge / Type / Shape
+模糊工具	模糊工具	Blur Tool
+横向	橫向	Landscape
+横幅 1500×500	橫幅 1500×500	Banner 1500×500
+橡皮擦工具	橡皮擦工具	Eraser Tool
+正在取消…	正在取消…	Cancelling…
+正在处理：	正在處理：	Working:
+正在导出…	正在轉存…	Exporting…
+正在录制：通过菜单执行的命令和所有调整/滤镜会被记录	正在錄製：透過選單執行的指令和所有調整/濾鏡會被記錄	Recording: menu commands and all adjustments/filters are recorded
+正在生成 PDF…	正在產生 PDF…	Creating PDF…
+正在编辑：图层蒙版	正在編輯：圖層遮色片	Editing: layer mask
+正常	正常	Normal
+正片叠底	色彩增值	Multiply
+步	步	steps
+步，工具：	步，工具：	steps, tool:
+每 1 分钟	每 1 分鐘	Every 1 minute
+每 10 分钟	每 10 分鐘	Every 10 minutes
+每 2 分钟	每 2 分鐘	Every 2 minutes
+每 5 分钟	每 5 分鐘	Every 5 minutes
+比例	比例	Ratio
+水平	水平	Horizontal
+水平居中	水平居中	Align Horizontal Centers
+水平居中分布	水平居中均分	Distribute Horizontal Centers
+水平翻转	水平翻轉	Flip Horizontal
+水平翻转画布	水平翻轉版面	Flip Canvas Horizontal
+水平间距	水平間距	Horizontal Spacing
+水平间距相等	水平間距相等	Equal Horizontal Spacing
+水波	水波	ZigZag
+水波…	水波…	ZigZag…
+污点修复画笔	污點修復筆刷	Spot Healing Brush
+污点修复画笔工具	污點修復筆刷工具	Spot Healing Brush Tool
+没有像素被选中	沒有選取任何像素	No pixels are selected
+没有可保留的像素	沒有可保留的像素	No pixels to keep
+没有可导出的图层	沒有可轉存的圖層	No layers to export
+没有可渐隐的操作	沒有可淡化的操作	Nothing to fade
+没有可用的路径，请先用钢笔工具 (P) 绘制	沒有可用的路徑，請先用筆型工具 (P) 繪製	No path yet — draw one with the Pen Tool (P) first
+没有可粘贴的样式	沒有可貼上的樣式	No style to paste
+没有已存储的选区	沒有已儲存的選取範圍	No saved selections
+没有执行分布（图层可能为空或被锁定）	沒有執行均分（圖層可能是空的或被鎖定）	Nothing was distributed (layers may be empty or locked)
+没有找到	沒有找到	Not found
+没有检测到	沒有偵測到	not detected
+没有路径可导出，请先用钢笔工具 (P) 绘制，或「选择	沒有路徑可轉存，請先用筆型工具 (P) 繪製，或「選取	No paths to export. Draw one with the Pen Tool (P) or use "Select
+没能应用「	無法套用「	Couldn't apply "
+油漆桶	油漆桶	Paint Bucket
+油漆桶工具	油漆桶工具	Paint Bucket Tool
+油画	油畫	Oil Paint
+油画…	油畫…	Oil Paint…
+波幅	振幅	Amplitude
+波浪	波形	Wave
+波浪…	波形…	Wave…
+波长	波長	Wavelength
+洋红 ↔ 绿色	洋紅 ↔ 綠色	Magenta ↔ Green
+流量	流量	Flow
+浏览器模式下会逐个下载。	瀏覽器模式下會逐一下載。	In browser mode each file is downloaded separately.
+浓度	密度	Density
+浮雕效果	浮雕	Emboss
+浮雕效果…	浮雕…	Emboss…
+海洋	海洋	Ocean
+海绵工具	海綿工具	Sponge Tool
+涂抹工具	指尖工具	Smudge Tool
+涂抹瑕疵区域，松开鼠标自动修复	塗抹瑕疵區域，放開滑鼠自動修復	Paint over blemishes; release to heal
+液化	液化	Liquify
+液化…	液化…	Liquify…
+深褐	深褐	Sepia
+混合模式	混合模式	Blend Mode
+混合选项…	混合選項…	Blending Options…
+添加 / 减去（同时按下 = 交叉）	增加 / 減去（同時按下 = 相交）	Add / Subtract (both = Intersect)
+添加到选区	增加至選取範圍	Add to Selection
+添加到选区 (Shift)	增加至選取範圍 (Shift)	Add to Selection (Shift)
+添加图层样式	增加圖層樣式	Add Layer Style
+添加图层蒙版	增加圖層遮色片	Add Layer Mask
+添加图层蒙版（有选区时按选区）	增加圖層遮色片（有選取範圍時依選取範圍）	Add layer mask (from the selection if there is one)
+添加文字	增加文字	Add Text
+添加杂色	增加雜訊	Add Noise
+添加杂色…	增加雜訊…	Add Noise…
+清除	清除	Clear
+清除参考线	清除參考線	Clear Guides
+清除图层样式	清除圖層樣式	Clear Layer Style
+清除最近打开的文件	清除最近使用的檔案	Clear Recent Files
+渐变	漸層	Gradient
+渐变叠加	漸層覆蓋	Gradient Overlay
+渐变填充	漸層填滿	Gradient Fill
+渐变工具	漸層工具	Gradient Tool
+渐变映射	漸層對應	Gradient Map
+渐变映射…	漸層對應…	Gradient Map…
+渐隐	淡化	Fade
+渐隐…	淡化…	Fade…
+渐隐「	淡化「	Fade "
+渐隐上一步	淡化上一步	Fade Last Step
+渲染	演算上色	Render
+滤色	濾色	Screen
+滤镜	濾鏡	Filter
+灰度系数 (×0.01)	Gamma 校正 (×0.01)	Gamma (×0.01)
+热成像	熱成像	Thermal
+照片滤镜	相片濾鏡	Photo Filter
+照片滤镜…	相片濾鏡…	Photo Filter…
+版本：	版本：	Version:
+球面化	魚眼效果	Spherize
+球面化…	魚眼效果…	Spherize…
+生成时间：	產生時間：	Generated:
+用前景色填充路径	用前景色填滿路徑	Fill path with foreground color
+用画笔描边路径	用筆刷筆畫路徑	Stroke path with brush
+用钢笔工具 (P) 绘制路径	用筆型工具 (P) 繪製路徑	Draw a path with the Pen Tool (P)
+画布	版面	Canvas
+画布大小	版面尺寸	Canvas Size
+画布大小…	版面尺寸…	Canvas Size…
+画笔·铅笔 / 橡皮擦 / 渐变·油漆桶	筆刷·鉛筆 / 橡皮擦 / 漸層·油漆桶	Brush·Pencil / Eraser / Gradient·Paint Bucket
+画笔大小　/ 硬度	筆刷大小　/ 硬度	Brush size / hardness
+画笔工具	筆刷工具	Brush Tool
+画笔设置	筆刷設定	Brush Settings
+画笔设置…	筆刷設定…	Brush Settings…
+白色	白色	White
+百分比	百分比	Percent
+的配置文件夹，请确认已安装并至少打开过一次	的設定資料夾，請確認已安裝並至少開啟過一次	config folder — make sure it's installed and has been opened at least once
+盖印可见图层	蓋印可見圖層	Stamp Visible
+盖印图层	蓋印圖層	Stamp Layers
+直方图	色階分佈圖	Histogram
+直线	線段	Line
+相对	相對	Relative
+着色	上色	Colorize
+矩形	矩形	Rectangle
+硬度	硬度	Hardness
+确定	確定	OK
+确定后选择保存的文件夹。	確定後選擇儲存的資料夾。	After OK, choose the folder to save to.
+秒）	秒）	s)
+移动	移動	Move
+移动 / 选框 / 套索 / 魔棒 / 裁剪	移動 / 選取畫面 / 套索 / 魔術棒 / 裁切	Move / Marquee / Lasso / Magic Wand / Crop
+移动图层	移動圖層	Move Layer
+移动图层组	移動圖層群組	Move Group
+移动复制	移動拷貝	Move Copy
+移动工具	移動工具	Move Tool
+移动所选图层	移動所選圖層	Move Selected Layers
+移动选区	移動選取範圍	Move Selection
+移除	移除	Remove
+移除失败：	移除失敗：	Remove failed:
+程序出了点问题，已记录下来。可以用「帮助	程式出了點問題，已記錄下來。可以用「說明	Something went wrong and was logged. You can use "Help
+空格+拖动　Ctrl/Alt+滚轮	空白鍵+拖移　Ctrl/Alt+滾輪	Space+drag   Ctrl/Alt+wheel
+窗口	視窗	Window
+笔尖	筆尖	Tip
+笔触半径	筆觸強度	Stroke radius
+第 1 步：连接你常用的 AI 软件	第 1 步：連線你常用的 AI 軟體	Step 1: connect your AI app
+第 2 步：用中文告诉 AI 要做什么	第 2 步：直接告訴 AI 要做什麼	Step 2: tell the AI what to do
+等线	等線	DengXian
+箭头	箭頭	Arrow
+粗	粗	Thick
+粘贴	貼上	Paste
+粘贴图层样式	貼上圖層樣式	Paste Layer Style
+系统：	系統：	System:
+紫 → 橙 双色调	紫 → 橙 雙色調	Purple → Orange duotone
+红	紅	Red
+红色	紅色	Red
+约束比例	強制比例	Constrain Proportions
+纯色	純色	Solid Color
+纵向	直向	Portrait
+纸张	紙張	Paper
+线宽	線寬	Line width
+线性	線性	Linear
+组	群組	Group
+结束颜色	結束顏色	End color
+绘画不透明度 10% … 100%	繪圖不透明度 10% … 100%	Painting opacity 10% … 100%
+绿	綠	Green
+绿色	綠色	Green
+编码失败	編碼失敗	Encoding failed
+编辑	編輯	Edit
+编辑文字	編輯文字	Edit Text
+编辑锚点	編輯錨點	Edit Anchor Point
+缩小	縮小顯示	Zoom Out
+缩放	縮放	Scale
+缩放/旋转	縮放/旋轉	Scale/Rotate
+缩放、旋转、翻转只能用于像素或文字图层；移动可以用于任何图层	縮放、旋轉、翻轉只能用於像素或文字圖層；移動可以用於任何圖層	Scale, rotate and flip only work on pixel or text layers; move works on any layer
+缩放以适合纸张	縮放以符合紙張	Scale to fit paper
+缩放以适合页面	縮放以符合頁面	Scale to fit page
+缩放工具	縮放顯示工具	Zoom Tool
+网格	格點	Grid
+网格设置	格點設定	Grid Settings
+网格设置…	格點設定…	Grid Settings…
+网格间距	格點間距	Grid spacing
+网页 1280×720	網頁 1280×720	Web 1280×720
+置为底层	移至最下層	Send to Back
+置为顶层	移至最上層	Bring to Front
+置入	置入	Place
+置入图像	置入影像	Place Image
+置入嵌入对象…	置入嵌入的物件…	Place Embedded…
+羽化	羽化	Feather
+羽化…	羽化…	Feather…
+羽化半径	羽化強度	Feather radius
+羽化选区	羽化選取範圍	Feather Selection
+肤色	膚色	Skin Tones
+背景	背景	Background
+背景内容	背景內容	Background Contents
+背景色	背景色	Background Color
+膨胀	膨脹	Bloat
+自动	自動	Auto
+自动保存失败	自動儲存失敗	Autosave failed
+自动修饰	自動修飾	Auto Enhance
+自动存储	自動儲存	Autosave
+自动存储会在后台保存未存储文档的恢复副本。程序意外关闭后，下次启动时可以恢复。正常存储或关闭文档后，恢复副本会被自动删除。	自動儲存會在背景儲存未儲存文件的復原副本。程式意外關閉後，下次啟動時可以復原。正常儲存或關閉文件後，復原副本會被自動刪除。	Autosave keeps recovery copies of unsaved documents in the background. If the app closes unexpectedly, you can recover them on the next start. Copies are deleted when you save or close a document normally.
+自动存储已关闭	自動儲存已關閉	Autosave is off
+自动存储设置…	自動儲存設定…	Autosave Settings…
+自动存储：每	自動儲存：每	Autosave: every
+自动对比度	自動對比	Auto Contrast
+自动色调	自動色調	Auto Tone
+自动选择图层	自動選取圖層	Auto-Select Layer
+自动颜色	自動色彩	Auto Color
+自定义	自訂	Custom
+自然饱和度	自然飽和度	Vibrance
+自然饱和度…	自然飽和度…	Vibrance…
+自由变换	任意變形	Free Transform
+自由变换（Shift 等比、Alt 中心、外侧拖动旋转）	任意變形（Shift 等比例、Alt 中心、外側拖移旋轉）	Free Transform (Shift: proportional, Alt: center, drag outside to rotate)
+至少需要保留一个图层	至少需要保留一個圖層	At least one layer must remain
+色彩平衡	色彩平衡	Color Balance
+色彩平衡…	色彩平衡…	Color Balance…
+色彩范围	顏色範圍	Color Range
+色彩范围…	顏色範圍…	Color Range…
+色板	色票	Swatches
+色相	色相	Hue
+色相/饱和度	色相/飽和度	Hue/Saturation
+色相/饱和度…	色相/飽和度…	Hue/Saturation…
+色调	色調	Tone
+色调分离	色調分離	Posterize
+色调分离…	色調分離…	Posterize…
+色调均化	均勻分配	Equalize
+色调颜色	色調顏色	Tint color
+色谱	光譜	Spectrum
+色阶	色階	Levels
+色阶…	色階…	Levels…
+菱形	菱形	Diamond
+蓝	藍	Blue
+蓝色	藍色	Blue
+行距 (×100)	行距 (×100)	Line spacing (×100)
+裁切	修剪	Trim
+裁切…	修剪…	Trim…
+裁切掉透明区域	修剪掉透明區域	Trim transparent areas
+裁剪	裁切	Crop
+裁剪工具	裁切工具	Crop Tool
+褶皱	縐摺	Pucker
+视图	檢視	View
+角度	角度	Angle
+角度:	角度:	Angle:
+角数	角數	Points
+解锁图层	解除鎖定圖層	Unlock Layer
+解锁透明像素	解除鎖定透明像素	Unlock Transparent Pixels
+设置仿制源	設定仿製來源	Set Clone Source
+设置前景色	設定前景色	Set Foreground Color
+设置历史记录画笔的源	設定步驟記錄筆刷的來源	Set the History Brush source
+设置背景色	設定背景色	Set Background Color
+该动作没有步骤	這個動作沒有步驟	This action has no steps
+该图层已有蒙版	這個圖層已有遮色片	This layer already has a mask
+该工具只能用于图层像素	這個工具只能用於圖層像素	This tool only works on layer pixels
+请先使用「编辑	請先使用「編輯	First use "Edit
+请先停止录制	請先停止錄製	Stop recording first
+请先建立选区	請先建立選取範圍	Make a selection first
+请先按住 Alt 键单击图像来设置仿制源点	請先按住 Alt 鍵按一下影像來設定仿製來源	Alt+click the image first to set a clone source
+请先用标尺工具拉出一条线	請先用尺標工具拉出一條線	Draw a line with the Ruler Tool first
+请先用选区框住要移除的内容	請先用選取範圍框住要移除的內容	Select what you want to remove first
+请至少选择一个尺寸	請至少選擇一個尺寸	Choose at least one size
+调整	調整	Adjustments
+调整图层	調整圖層	Adjustment Layer
+起始颜色	起始顏色	Start color
+距离	距離	Distance
+路径	路徑	Paths
+路径导出为 SVG	路徑轉存為 SVG	Export Paths as SVG
+路径导出为 SVG…	路徑轉存為 SVG…	Export Paths as SVG…
+载入图层选区	載入圖層選取範圍	Load Layer Selection
+载入图层透明度	載入圖層透明度	Load Layer Transparency
+载入蒙版为选区	載入遮色片為選取範圍	Load Mask as Selection
+载入选区	載入選取範圍	Load Selection
+载入选区…	載入選取範圍…	Load Selection…
+输入白场	輸入亮部	Input white
+输入黑场	輸入暗部	Input black
+输出白场	輸出亮部	Output white
+输出黑场	輸出暗部	Output black
+边数	邊數	Sides
+边界…	邊界…	Border…
+边界选区	邊界選取範圍	Border Selection
+运行环境：浏览器	執行環境：瀏覽器	Running in: browser
+还原	還原	Undo
+还没有。	還沒有。	None yet.
+还没有使用过滤镜	還沒有使用過濾鏡	No filter used yet
+这次启动后还没有 AI 操作。	這次啟動後還沒有 AI 操作。	No AI activity since this launch.
+连接 AI	連線 AI	Connect AI
+连接 AI（MCP）	連線 AI（MCP）	Connect AI (MCP)
+连接 AI（MCP）…	連線 AI（MCP）…	Connect AI (MCP)…
+连接后需要重启那个 AI 软件。没有列出的软件（Cherry Studio、Trae、Claude Code 等）请用下面的配置手动添加。	連線後需要重新啟動那個 AI 軟體。沒有列出的軟體（Cherry Studio、Trae、Claude Code 等）請用下面的設定手動新增。	Restart the AI app after connecting. For apps not listed (Cherry Studio, Trae, Claude Code, etc.) add the configuration below manually.
+连接失败：	連線失敗：	Connection failed:
+连续的	連續的	Contiguous
+退出	結束	Exit
+适合屏幕	符合螢幕	Fit on Screen
+逆时针	逆時針	Counterclockwise
+逆时针 90°	逆時針 90°	90° Counterclockwise
+逆时针旋转 90°	逆時針旋轉 90°	Rotate 90° Counterclockwise
+逆时针旋转扭曲	逆時針扭轉	Twirl Counterclockwise
+选区	選取範圍	Selection
+选区太大，周围没有足够的取样区域	選取範圍太大，周圍沒有足夠的取樣區域	The selection is too big — there isn't enough surrounding area to sample
+选区太小，无法生成路径	選取範圍太小，無法產生路徑	The selection is too small to make a path
+选区已存储	選取範圍已儲存	Selection saved
+选择	選取	Select
+选框工具	選取畫面工具	Marquee Tool
+透明	透明	Transparent
+透明像素	透明像素	Transparent Pixels
+透明像素已锁定	透明像素已鎖定	Transparent pixels are locked
+透明区域打印为白色	透明區域列印為白色	Print transparent areas as white
+逐项填写的软件：命令	逐項填寫的軟體：指令	For apps with separate fields: command
+通过剪切的图层	剪下的圖層	Layer via Cut
+通过拷贝 / 剪切的图层	拷貝 / 剪下的圖層	Layer via Copy / Cut
+通过拷贝的图层	拷貝的圖層	Layer via Copy
+通道	色版	Channel
+遇到问题时，把下面的内容复制后发给作者，并说明当时在做什么。报告里可能包含你电脑上的文件路径，不包含图片内容。	遇到問題時，把下面的內容拷貝後傳給作者，並說明當時在做什麼。報告裡可能包含你電腦上的檔案路徑，不包含圖片內容。	When something goes wrong, copy the text below, send it to the author and describe what you were doing. It may contain file paths from your computer, but no image content.
+邻近（硬边缘）	最接近像素（硬邊）	Nearest Neighbor (hard edges)
+释放剪贴蒙版	釋放剪裁遮色片	Release Clipping Mask
+重做	重做	Redo
+重命名图层	重新命名圖層	Rename Layer
+重命名路径	重新命名路徑	Rename Path
+重复上次滤镜	重複上次濾鏡	Repeat Last Filter
+重建	重建	Reconstruct
+重新连接	重新連線	Reconnect
+重新选择	重新選取	Reselect
+重新采样	重新取樣	Resample
+钢笔	筆型	Pen
+钢笔压力控制大小	筆的壓力控制大小	Pen pressure controls size
+钢笔工具	筆型工具	Pen Tool
+钢笔工具　/ 路径转为选区	筆型工具　/ 路徑轉為選取範圍	Pen Tool / path to selection
+铅笔工具	鉛筆工具	Pencil Tool
+铬黄	鉻黃	Chrome
+锁定	鎖定	Lock
+锁定全部	全部鎖定	Lock All
+锁定全部 (Ctrl+/)	全部鎖定 (Ctrl+/)	Lock All (Ctrl+/)
+锁定图层	鎖定圖層	Lock Layer
+锁定透明像素	鎖定透明像素	Lock Transparent Pixels
+锁定透明像素 (/)	鎖定透明像素 (/)	Lock Transparent Pixels (/)
+锁定：	鎖定：	Lock:
+锐化	銳利化	Sharpen
+锐化…	銳利化…	Sharpen…
+锐化工具	銳利化工具	Sharpen Tool
+键盘快捷键	鍵盤快速鍵	Keyboard Shortcuts
+镜头光晕	反光效果	Lens Flare
+镜头光晕…	反光效果…	Lens Flare…
+闭合路径	封閉路徑	Close Path
+问题报告	問題報告	Problem Report
+问题报告已复制	問題報告已拷貝	Problem report copied
+间距	間距	Spacing
+阈值	臨界值	Threshold
+阈值…	臨界值…	Threshold…
+阈值色阶	臨界值色階	Threshold level
+阴影	陰影	Shadows
+阴影/高光	陰影/亮部	Shadows/Highlights
+阴影/高光…	陰影/亮部…	Shadows/Highlights…
+阴影数量	陰影總量	Shadow amount
+随机种子	隨機種子	Random seed
+隐藏/显示所有面板	隱藏/顯示所有面板	Hide/Show All Panels
+隐藏/显示面板	隱藏/顯示面板	Hide/Show Panels
+隐藏全部	全部隱藏	Hide All
+隐藏图层	隱藏圖層	Hide Layer
+隐藏选区	隱藏選取範圍	Hide Selection
+需要更新	需要更新	Needs update
+需要模型支持工具调用；要让 AI 看到画面，还需要能识别图片的模型。	需要模型支援工具呼叫；要讓 AI 看到畫面，還需要能辨識圖片的模型。	The model must support tool calling; to let the AI see the image, it also needs to understand images.
+青色 ↔ 红色	青色 ↔ 紅色	Cyan ↔ Red
+非正方形时	非正方形時	When not square
+页边距	邊界	Margins
+页面大小	頁面大小	Page size
+页）	頁）	pages)
+页，	頁，	pages,
+顶对齐	頂部對齊	Align Top Edges
+顶边	頂部	Top Edges
+顺时针	順時針	Clockwise
+顺时针 90°	順時針 90°	90° Clockwise
+顺时针旋转 90°	順時針旋轉 90°	Rotate 90° Clockwise
+顺时针旋转扭曲	順時針扭轉	Twirl Clockwise
+预设	預設集	Preset
+颜色	顏色	Color
+颜色…	顏色…	Color…
+颜色减淡	加亮顏色	Color Dodge
+颜色加深	加深顏色	Color Burn
+颜色叠加	顏色覆蓋	Color Overlay
+颜色填充	顏色填滿	Color Fill
+颜色容差	顏色容許度	Fuzziness
+风格化	風格化	Stylize
+饱和度	飽和度	Saturation
+马赛克	馬賽克	Mosaic
+马赛克…	馬賽克…	Mosaic…
+高光	亮部	Highlights
+高光数量	亮部總量	Highlight amount
+高反差保留	顏色快調	High Pass
+高反差保留…	顏色快調…	High Pass…
+高度 (px)	高度 (px)	Height (px)
+高斯分布	高斯分佈	Gaussian
+高斯模糊	高斯模糊	Gaussian Blur
+高斯模糊…	高斯模糊…	Gaussian Blur…
+魔术橡皮擦	魔術橡皮擦	Magic Eraser
+魔术橡皮擦工具	魔術橡皮擦工具	Magic Eraser Tool
+魔棒工具	魔術棒工具	Magic Wand Tool
+黄色 ↔ 蓝色	黃色 ↔ 藍色	Yellow ↔ Blue
+黑 → 白	黑 → 白	Black → White
+黑体	黑體	SimHei
+黑白	黑白	Black & White
+黑白…	黑白…	Black & White…
+黑白高对比	黑白高對比	High-Contrast B&W
+黑色	黑色	Black
+默认前景色和背景色 (D)	預設前景色和背景色 (D)	Default Foreground and Background Colors (D)
+（仅桌面版可用）	（僅桌面版可用）	(desktop only)
+（已恢复）	（已復原）	(recovered)
+（无）	（無）	(none)
+（没有记录到错误）	（沒有記錄到錯誤）	(no errors logged)
+（相对	（相對	(relative
+（组内的图层：	（群組內的圖層：	(layers in the group:
+（至少 3 个图层）	（至少 3 個圖層）	(at least 3 layers)
+（请用 #rrggbb）	（請用 #rrggbb）	(use #rrggbb)
+（读取日志失败：	（讀取記錄失敗：	(failed to read log:
+（调整图层）	（調整圖層）	(adjustment layer)
+），内存	），記憶體	), memory
+＋ 将前景色添加到色板	＋ 將前景色加入色票	＋ Add foreground color to swatches
+，文档	，文件	, document
+，请先安装并打开一次	，請先安裝並開啟一次	— install it and open it once first
+：位置已经对齐	：位置已經對齊	: already aligned

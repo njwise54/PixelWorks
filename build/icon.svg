@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- 像素工坊 PixelWorks 图标：蓝紫渐变圆角底板 + 白色像素方块拼成的 P + 右下角渐小的橙色“笔触”像素 -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3aa0ff"/>
+      <stop offset="0.55" stop-color="#2d6ff0"/>
+      <stop offset="1" stop-color="#5a36e0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc23d"/>
+      <stop offset="1" stop-color="#ff6a3d"/>
+    </linearGradient>
+    <linearGradient id="px" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e3ecff"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0b1a5c" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#bg)"/>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#shine)"/>
+  <rect x="16.5" y="16.5" width="223" height="223" rx="51.5" fill="none" stroke="#fff" stroke-opacity="0.18"/>
+  <g filter="url(#drop)">
+    <!-- 网格单元 28px，方块 24px；P 占 4 列 × 6 行，左上角在 (62,44) -->
+    <g fill="url(#px)">
+      <rect x="62"  y="44"  width="24" height="24" rx="5"/>
+      <rect x="90"  y="44"  width="24" height="24" rx="5"/>
+      <rect x="118" y="44"  width="24" height="24" rx="5"/>
+      <rect x="62"  y="72"  width="24" height="24" rx="5"/>
+      <rect x="146" y="72"  width="24" height="24" rx="5"/>
+      <rect x="62"  y="100" width="24" height="24" rx="5"/>
+      <rect x="146" y="100" width="24" height="24" rx="5"/>
+      <rect x="62"  y="128" width="24" height="24" rx="5"/>
+      <rect x="90"  y="128" width="24" height="24" rx="5"/>
+      <rect x="118" y="128" width="24" height="24" rx="5"/>
+      <rect x="62"  y="156" width="24" height="24" rx="5"/>
+      <rect x="62"  y="184" width="24" height="24" rx="5"/>
+    </g>
+    <rect x="146" y="164" width="26" height="26" rx="5" fill="url(#hot)"/>
+  </g>
+  <rect x="179" y="197" width="15" height="15" rx="4" fill="#ffb867"/>
+</svg>

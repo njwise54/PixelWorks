@@ -1,0 +1,52 @@
+# v2.2 第二批补齐的功能
+Alt+单击设置源点，涂抹后松开鼠标自动融合颜色	Alt+按一下設定來源，塗抹後放開滑鼠自動融合顏色	Alt+click to set the source; colors blend in when you release the mouse
+中性色	中間調	Neutrals
+位置已锁定	位置已鎖定	Position locked
+保留细节	保留細節	Preserve details
+修复画笔	修復筆刷	Healing Brush
+修复画笔工具	修復筆刷工具	Healing Brush Tool
+修补	修補	Patch
+修补工具	修補工具	Patch Tool
+先圈出要修补的区域，再把选区拖到干净的地方，松开鼠标完成修补	先圈出要修補的區域，再把選取範圍拖到乾淨的地方，放開滑鼠完成修補	Outline the area to fix, then drag the selection onto a clean area and release
+减少杂色	減少雜訊	Reduce Noise
+减少杂色…	減少雜訊…	Reduce Noise…
+创建新快照	建立新快照	Create new snapshot
+删除快照	刪除快照	Delete snapshot
+单击眼睛	按一下眼睛	Click the eye
+单色（使用「输出：红」的设置）	單色（使用「輸出：紅」的設定）	Monochrome (uses the "Output: Red" settings)
+变暗量	變暗量	Darken amount
+只擦掉和笔刷中心颜色相近的像素	只擦掉和筆刷中心顏色相近的像素	Erases only pixels similar to the color under the brush center
+可选颜色	選取顏色	Selective Color
+可选颜色…	選取顏色…	Selective Color…
+图层位置已锁定	圖層位置已鎖定	The layer position is locked
+已创建快照	已建立快照	Snapshot created:
+常数	常數	Constant
+快照	快照	Snapshot
+快照：	快照：	Snapshot:
+方法	方法	Method
+相对	相對	Relative
+绝对	絕對	Absolute
+智能锐化	智慧型銳利化	Smart Sharpen
+智能锐化…	智慧型銳利化…	Smart Sharpen…
+替换颜色	取代顏色	Replace Color
+替换颜色…	取代顏色…	Replace Color…
+洋红	洋紅	Magentas
+瞳孔范围	瞳孔範圍	Pupil size
+红眼	紅眼	Red Eye
+红眼工具	紅眼工具	Red Eye Tool
+背景橡皮擦	背景橡皮擦	Background Eraser
+背景橡皮擦工具	背景橡皮擦工具	Background Eraser Tool
+表面模糊	表面模糊	Surface Blur
+表面模糊…	表面模糊…	Surface Blur…
+要替换的颜色	要取代的顏色	Color to replace
+解锁位置	解除鎖定位置	Unlock Position
+输出：红	輸出：紅	Output: Red
+输出：绿	輸出：綠	Output: Green
+输出：蓝	輸出：藍	Output: Blue
+这里没有找到红眼	這裡沒有找到紅眼	No red eye found here
+通道混合器	色版混合器	Channel Mixer
+通道混合器…	色版混合器…	Channel Mixer…
+锁定位置	鎖定位置	Lock Position
+青色	青色	Cyan
+黄色	黃色	Yellow
+📷 创建快照	📷 建立快照	📷 New Snapshot

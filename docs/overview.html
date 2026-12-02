@@ -1,0 +1,317 @@
+<title>像素工坊 PixelWorks 功能总览</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  /* 版式：左侧细工具栏般的分区索引 + 右侧内容，呼应编辑器自身的界面；窄屏时索引隐藏 */
+  :root {
+    --bg: #f4f6fa; --surface: #ffffff; --sunk: #e9edf4; --line: #d6dce6;
+    --fg: #172033; --muted: #5b6678; --accent: #1f7ae0; --accent-soft: #e3effc; --ok: #1d8a52; --no: #a3acba;
+    --f-display: "Space Grotesk", "Noto Sans SC", system-ui, sans-serif;
+    --f-body: "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+    --f-mono: "JetBrains Mono", Consolas, monospace;
+    --s1: .8125rem; --s2: .9375rem; --s3: 1.125rem; --s4: 1.5rem; --s5: 2.25rem;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #15181e; --surface: #1d2129; --sunk: #252a34; --line: #323946;
+    --fg: #e4e8ef; --muted: #98a2b3; --accent: #4ea3ff; --accent-soft: #1b2c42; --ok: #4cc287; --no: #5c6676; color-scheme: dark } }
+  :root[data-theme="dark"] {
+    --bg: #15181e; --surface: #1d2129; --sunk: #252a34; --line: #323946;
+    --fg: #e4e8ef; --muted: #98a2b3; --accent: #4ea3ff; --accent-soft: #1b2c42; --ok: #4cc287; --no: #5c6676; color-scheme: dark }
+
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font: 400 var(--s2)/1.75 var(--f-body);
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 4rem; }
+  .wrap { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 3rem; }
+  h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; }
+  h2 { font-size: var(--s4); font-weight: 700; letter-spacing: -.01em; }
+  h3 { font-size: var(--s3); font-weight: 700; }
+  p { margin: 0; max-width: 65ch; }
+  a { color: var(--accent); }
+  kbd { font: 500 .78rem/1 var(--f-mono); padding: .28em .5em; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; background: var(--surface); color: var(--fg); white-space: nowrap; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* 分区索引 */
+  nav { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 2rem); align-self: start; margin-top: 2rem; display: flex; flex-direction: column; gap: .15rem; font-size: var(--s1); }
+  nav .brand { font: 700 var(--s3) var(--f-display); color: var(--accent); margin-bottom: 1rem; display: flex; align-items: center; gap: .5rem; }
+  nav a { color: var(--muted); text-decoration: none; padding: .3rem .6rem; border-left: 2px solid var(--line); }
+  nav a:hover { color: var(--fg); border-left-color: var(--accent); }
+
+  main { min-width: 0; display: flex; flex-direction: column; gap: 3.5rem; padding-top: 2rem; }
+  section { display: flex; flex-direction: column; gap: 1.25rem; scroll-margin-top: 1.5rem; }
+  .lead { color: var(--muted); }
+
+  /* 开篇 */
+  .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem; align-items: center; }
+  .hero h1 { font-size: var(--s5); line-height: 1.15; font-weight: 700; letter-spacing: -.02em; }
+  .hero h1 span { color: var(--accent); }
+  .hero .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+  .chip { font-size: var(--s1); padding: .2rem .65rem; border-radius: 999px; background: var(--sunk); color: var(--muted); }
+  .chip.on { background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+  .hero-copy { display: flex; flex-direction: column; gap: 1rem; }
+
+  /* 迷你编辑器窗口 */
+  .mock { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #1e1e1e; box-shadow: 0 12px 32px rgba(15, 25, 45, .18); aspect-ratio: 16 / 10; max-width: 100%; display: grid; grid-template-rows: 18px 1fr; }
+  .mock .bar { background: #252525; display: flex; gap: 10px; align-items: center; padding: 0 8px; font: 500 9px var(--f-body); color: #9a9a9a; }
+  .mock .bar b { color: #2d8cf0; }
+  .mock .body { display: grid; grid-template-columns: 26px 1fr 30%; min-height: 0; }
+  .mock .tools { background: #2b2b2b; display: flex; flex-direction: column; align-items: center; gap: 3px; padding-top: 5px; }
+  .mock .tools svg { width: 13px; height: 13px; fill: none; stroke: #c8c8c8; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .mock .tools .act { background: #474747; border-radius: 3px; }
+  .mock .stage { background: #232323; display: grid; place-items: center; padding: 10%; }
+  .mock .art { width: 100%; aspect-ratio: 3 / 2; position: relative; background: linear-gradient(135deg, #ff5e3a, #2a6df4); }
+  .mock .art::before { content: ""; position: absolute; width: 30%; aspect-ratio: 1; border-radius: 50%; background: #fff; left: 35%; top: 22%; }
+  .mock .art::after { content: ""; position: absolute; inset: 14% 18% 30% 30%; border: 1px dashed #fff; }
+  .mock .panel { background: #2b2b2b; display: flex; flex-direction: column; gap: 3px; padding: 6px; }
+  .mock .row { height: 14px; border-radius: 2px; background: #3a3a3a; }
+  .mock .row.sel { background: #2d5d8f; }
+  .mock .row.in { margin-left: 8px; }
+
+  /* 工具 */
+  .tool-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .group { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .55rem; }
+  .group h3 { font-size: var(--s1); color: var(--muted); letter-spacing: .08em; font-weight: 500; font-family: var(--f-body); }
+  .tool { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: .6rem; align-items: center; font-size: var(--s2); }
+  .tool svg { width: 20px; height: 20px; fill: none; stroke: var(--fg); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* 功能列表 */
+  .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2.5rem; }
+  .feat { display: flex; flex-direction: column; gap: .35rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+  .feat h3 { font-size: var(--s2); }
+  .feat p { color: var(--muted); font-size: var(--s2); }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chips span { font-size: var(--s1); padding: .2rem .6rem; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+  .count { font: 700 var(--s1) var(--f-mono); color: var(--accent); margin-left: .4rem; }
+
+  /* 格式表 */
+  .table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: var(--s2); }
+  th, td { text-align: left; padding: .6rem .9rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: var(--s1); color: var(--muted); font-weight: 500; background: var(--sunk); }
+  tr:last-child td { border-bottom: 0; }
+  td.y { color: var(--ok); font-weight: 700; } td.n { color: var(--no); }
+  td small { color: var(--muted); display: block; font-size: var(--s1); line-height: 1.5; }
+  .fmt { font: 500 var(--s1) var(--f-mono); }
+
+  /* 快捷键 */
+  .keys { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 2.5rem; }
+  .key { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .45rem 0; border-bottom: 1px dashed var(--line); }
+  .key span:first-child { color: var(--muted); }
+  .key .combo { display: flex; gap: .25rem; flex-wrap: wrap; justify-content: flex-end; }
+
+  /* 使用说明 */
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; counter-reset: s; }
+  .step { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .4rem; }
+  .step::before { counter-increment: s; content: counter(s); font: 700 var(--s3) var(--f-display); color: var(--accent); }
+  .step p { color: var(--muted); font-size: var(--s2); }
+  .note { font-size: var(--s1); color: var(--muted); }
+  .missing { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .missing span { font-size: var(--s1); padding: .2rem .6rem; border-radius: 4px; background: var(--sunk); color: var(--muted); }
+  footer { color: var(--muted); font-size: var(--s1); border-top: 1px solid var(--line); padding-top: 1rem; }
+
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    nav { display: none; }
+    .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .hero, .cols, .keys, .steps, .tool-grid { grid-template-columns: minmax(0, 1fr); }
+    .hero h1 { font-size: 1.85rem; }
+  }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<div class="wrap">
+  <nav aria-label="目录">
+    <div class="brand"><svg width="22" height="22" viewBox="0 0 256 256" aria-hidden="true"><defs><linearGradient id="pwbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3aa0ff"/><stop offset=".55" stop-color="#2d6ff0"/><stop offset="1" stop-color="#5a36e0"/></linearGradient></defs><rect width="256" height="256" rx="56" fill="url(#pwbg)"/><g fill="#fff"><rect x="48" y="32" width="96" height="32"/><rect x="48" y="32" width="32" height="192"/><rect x="144" y="64" width="32" height="64"/><rect x="48" y="128" width="96" height="32"/></g><rect x="176" y="192" width="32" height="32" fill="#ff9a3d"/></svg> 像素工坊</div>
+    <a href="#tools">工具</a>
+    <a href="#layers">图层与选区</a>
+    <a href="#adjust">调整与滤镜</a>
+    <a href="#files">文件格式</a>
+    <a href="#workspace">界面与效率</a>
+    <a href="#ai">让 AI 操作</a>
+    <a href="#keys">常用快捷键</a>
+    <a href="#start">开始使用</a>
+  </nav>
+
+  <main>
+    <section class="hero" aria-labelledby="t-hero">
+      <div class="hero-copy">
+        <h1 id="t-hero">一款类 Photoshop 的<br><span>桌面图像编辑器</span></h1>
+        <p class="lead">图层、蒙版、选区、调整、滤镜、钢笔路径都有，还能读写 PSD。快捷键基本和 Photoshop 一致，上手不用重新学。</p>
+        <div class="meta">
+          <span class="chip on">v2.7.1</span><span class="chip">简体 · 繁體 · English</span><span class="chip">Windows 64 位</span><span class="chip">免安装</span><span class="chip">39 个工具</span><span class="chip">23 种调整 · 32 种滤镜</span>
+        </div>
+      </div>
+      <div class="mock" role="img" aria-label="像素工坊编辑器界面示意：左侧工具栏，中间画布，右侧图层面板">
+        <div class="bar"><b>◆ 像素工坊</b><span>文件</span><span>编辑</span><span>图像</span><span>图层</span><span>选择</span><span>滤镜</span></div>
+        <div class="body">
+          <div class="tools" id="mockTools"></div>
+          <div class="stage"><div class="art"></div></div>
+          <div class="panel"><div class="row"></div><div class="row sel"></div><div class="row in"></div><div class="row in"></div><div class="row"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" aria-labelledby="t-tools">
+      <h2 id="t-tools">工具<span class="count">39</span></h2>
+      <p class="lead">同组工具可以右键或长按工具栏图标切换，也可以重复按同一个快捷键切换。</p>
+      <div class="tool-grid" id="toolGrid"></div>
+    </section>
+
+    <section id="layers" aria-labelledby="t-layers">
+      <h2 id="t-layers">图层与选区</h2>
+      <div class="cols">
+        <div class="feat"><h3>多种图层</h3><p>普通图层、可再次编辑的文字图层（支持拖出段落文本框自动换行、竖排、下划线、删除线和扇形、拱形、旗帜等 10 种变形）和形状图层（单击形状就能改颜色、大小、角数，缩放旋转后边缘依然清晰）、可嵌套折叠的图层组、14 种不破坏原图的调整图层，以及纯色、渐变、图案填充图层。</p></div>
+        <div class="feat"><h3>蒙版与混合</h3><p>图层蒙版、剪贴蒙版、16 种混合模式、不透明度；可锁定透明像素、锁定位置或锁定整个图层。</p></div>
+        <div class="feat"><h3>图层样式</h3><div class="chips"><span>投影</span><span>外发光</span><span>内阴影</span><span>内发光</span><span>颜色叠加</span><span>渐变叠加</span><span>描边</span></div></div>
+        <div class="feat"><h3>多选、对齐与分布</h3><p>在图层面板按住 <kbd>Ctrl</kbd> 或 <kbd>Shift</kbd> 多选，可一起移动、编组、合并、复制、删除。可相对所选图层、画布或选区做左、中、右、顶、中、底对齐，也能按中心或等间距分布。文字图层对齐后仍可编辑。</p></div>
+        <div class="feat"><h3>整理图层</h3><p>拖动排序、编组与取消编组、向下合并、合并可见图层、拼合图像、盖印可见图层。</p></div>
+        <div class="feat"><h3>像素级选区</h3><p>支持羽化；可新建、添加、减去、交叉。可扩展、收缩、加边界、平滑，可扩大选取、选取相似、变换选区。另有快速选择工具、色彩范围、快速蒙版，以及存储和载入选区。</p></div>
+        <div class="feat"><h3>编辑</h3><p>自由变换（缩放、旋转、翻转、斜切、扭曲、透视）；内容识别填充，去掉选中的物体并用周围内容补上；填充、描边、渐隐上一步、定义图案。</p></div>
+      </div>
+    </section>
+
+    <section id="adjust" aria-labelledby="t-adjust">
+      <h2 id="t-adjust">调整与滤镜</h2>
+      <p class="lead">调色和滤镜都带实时预览；有选区时只作用在选区内。调整也可以建成调整图层，随时回头修改。</p>
+      <div class="cols">
+        <div class="feat"><h3>调整<span class="count">23</span></h3>
+          <div class="chips"><span>曲线</span><span>色阶</span><span>亮度/对比度</span><span>曝光度</span><span>自然饱和度</span><span>色相/饱和度</span><span>色彩平衡</span><span>黑白</span><span>照片滤镜</span><span>渐变映射</span><span>可选颜色</span><span>通道混合器</span><span>替换颜色</span><span>阴影/高光</span><span>反相</span><span>色调分离</span><span>阈值</span><span>去色</span><span>怀旧</span><span>色调均化</span><span>自动色调</span><span>自动对比度</span><span>自动颜色</span></div></div>
+        <div class="feat"><h3>滤镜<span class="count">32</span></h3>
+          <div class="chips"><span>液化</span><span>高斯模糊</span><span>动感模糊</span><span>径向模糊</span><span>旋转模糊</span><span>表面模糊</span><span>锐化</span><span>USM 锐化</span><span>智能锐化</span><span>减少杂色</span><span>添加杂色</span><span>中间值</span><span>旋转扭曲</span><span>挤压</span><span>球面化</span><span>波浪</span><span>水波</span><span>极坐标</span><span>马赛克</span><span>晶格化</span><span>彩色半调</span><span>云彩</span><span>镜头光晕</span><span>浮雕</span><span>查找边缘</span><span>曝光过度</span><span>油画</span><span>高反差保留</span><span>位移</span><span>最小值</span><span>最大值</span><span>暗角</span></div></div>
+      </div>
+    </section>
+
+    <section id="files" aria-labelledby="t-files">
+      <h2 id="t-files">文件格式</h2>
+      <div class="table-box">
+        <table>
+          <thead><tr><th>格式</th><th>打开</th><th>存储 / 导出</th><th>保留图层</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td class="fmt">.pfp</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td>像素工坊工程文件，完整保留图层组、调整图层、蒙版、样式、可编辑文字和形状、参考线和路径</td></tr>
+            <tr><td class="fmt">.psd</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td>可与 Photoshop 互通<small>保存为 PSD 时文字、形状和图层样式会栅格化，调整图层只保留效果</small></td></tr>
+            <tr><td class="fmt">.png · .webp</td><td class="y">✓</td><td class="y">✓</td><td class="n">—</td><td>保留透明背景；可调品质与缩放</td></tr>
+            <tr><td class="fmt">.jpg</td><td class="y">✓</td><td class="y">✓</td><td class="n">—</td><td>透明区域填白；可调品质</td></tr>
+            <tr><td class="fmt">.pdf</td><td class="n">—</td><td class="y">✓</td><td class="n">—</td><td>A4、A3、Letter 等纸张；可把多个文档合成一个多页 PDF</td></tr>
+            <tr><td class="fmt">.ico</td><td class="n">—</td><td class="y">✓</td><td class="n">—</td><td>一个文件内含 16–256 px 多个尺寸，用于程序或网站图标</td></tr>
+            <tr><td class="fmt">.svg</td><td class="n">—</td><td class="y">✓</td><td class="n">—</td><td>导出钢笔路径为矢量文件</td></tr>
+            <tr><td class="fmt">.gif · .bmp · .avif</td><td class="y">✓</td><td class="n">—</td><td class="n">—</td><td>只读；GIF 读取第一帧</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cols">
+        <div class="feat"><h3>存储</h3><p><kbd>Ctrl</kbd> <kbd>S</kbd> 直接覆盖原文件；「存储为」可另选格式；「最近打开」记住最近 10 个文件。</p></div>
+        <div class="feat"><h3>批量导出</h3><p>每个图层导出成单独图片、只导出选区，或一次导出 @0.5x 至 @4x 多种尺寸。</p></div>
+        <div class="feat"><h3>自动保存与恢复</h3><p>默认每 2 分钟在后台保存恢复副本。程序意外关闭后，下次启动可以找回未存储的文档。</p></div>
+        <div class="feat"><h3>打印</h3><p>可设置纸张、方向、缩放方式和页边距，然后交给系统打印对话框。</p></div>
+      </div>
+    </section>
+
+    <section id="workspace" aria-labelledby="t-ws">
+      <h2 id="t-ws">界面与效率</h2>
+      <div class="cols">
+        <div class="feat"><h3>多文档与辅助线</h3><p>标签页同时打开多个文档；标尺、可拖出的参考线、网格、对齐吸附，放大后显示像素网格；可以旋转画布视图（只改显示，不改图像），方便顺着手势画画。</p></div>
+        <div class="feat"><h3>面板</h3><div class="chips"><span>导航器</span><span>直方图</span><span>信息</span><span>属性</span><span>颜色</span><span>色板</span><span>图层</span><span>通道</span><span>路径</span><span>历史记录</span><span>动作</span></div></div>
+        <div class="feat"><h3>首选项</h3><p>「编辑 &gt; 首选项」（<kbd>Ctrl</kbd> <kbd>K</kbd>）：标尺和尺寸单位（像素、厘米、毫米、英寸）、历史记录步数、界面缩放、自动存储、语言。图像大小可按厘米、英寸设置并调整分辨率；文字可使用电脑里安装的所有字体。</p></div>
+        <div class="feat"><h3>三种界面语言</h3><p>简体中文、繁體中文（台湾 Photoshop 用语）、English。在「编辑 &gt; 语言 / Language」里切换；新装时跟随系统语言。</p></div>
+        <div class="feat"><h3>自由摆放面板</h3><p>拖动面板之间的分隔条调整高度；把页签拖到画布上变成浮动窗口，拖到别的面板页签栏里合并，拖回右侧重新停靠。浮动窗口可拖右下角改大小。布局会被记住，「窗口 &gt; 复位工作区」可以还原。</p></div>
+        <div class="feat"><h3>撤销与历史记录</h3><p>每个文档保留最近 60 步，可以直接跳回任意一步，选区和钢笔路径的修改也能撤销；历史记录画笔能把某一步的样子局部画回来；可以创建快照，随时回到某个状态。</p></div>
+        <div class="feat"><h3>动作</h3><p>把一串调整和滤镜录下来，之后一键回放；预置了「复古照片」「自动修饰」「黑白高对比」三个动作。</p></div>
+      </div>
+    </section>
+
+    <section id="ai" aria-labelledby="t-ai">
+      <h2 id="t-ai">让 AI 操作像素工坊</h2>
+      <p class="lead">像素工坊支持 MCP 协议：连接好以后，直接用中文告诉 AI 要做什么，它会在像素工坊里一步步完成，你可以在窗口里实时看到。AI 的每一步都进入历史记录，随时可以撤销。</p>
+      <div class="steps">
+        <div class="step"><h3>打开开关</h3><p>在像素工坊菜单「AI &gt; 连接 AI」中勾选「允许 AI 操作像素工坊」。默认是关闭的。</p></div>
+        <div class="step"><h3>一键连接</h3><p>在同一页面点你常用 AI 软件旁边的「一键连接」，然后重启那个 AI 软件。只需要做一次。</p></div>
+        <div class="step"><h3>开始对话</h3><p>在 AI 软件里直接说要做什么。像素工坊没开着时，AI 会自动把它打开。</p></div>
+      </div>
+      <div class="table-box">
+        <table>
+          <thead><tr><th>AI 软件</th><th>连接方式</th></tr></thead>
+          <tbody>
+            <tr><td>Claude 桌面版、Cursor、Windsurf、VS Code（Copilot）</td><td>「连接 AI」页面里一键连接</td></tr>
+            <tr><td>Cherry Studio、Trae 等其他支持 MCP 的软件</td><td>在「连接 AI」页面复制配置，粘贴到该软件的 MCP 设置里</td></tr>
+            <tr><td>Claude Code</td><td>复制页面上的一条命令，在终端运行</td></tr>
+            <tr><td>网页版或手机 App 的聊天 AI（ChatGPT 网页、豆包、Kimi 等）</td><td class="n">不能连接本机程序</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cols">
+        <div class="feat"><h3>可以这样说</h3><p>「看一下当前的图，把整体调暖一点，再加一个暗角」<br>「新建一张 1080×1080 的图，深蓝渐变背景，中间写白色大标题"周末市集"」<br>「把 D:\照片 里的所有图片调亮，缩到 1080 宽，导出成 JPG 到 D:\照片\输出」</p></div>
+        <div class="feat"><h3>AI 能用的功能</h3><p>32 个工具：新建、打开、存储、导出，查看画面截图，图层、文字、形状、画笔、填充、选区，48 种调整和滤镜，调整图层，图层样式，变换、对齐、分布，内容识别填充，撤销和动作。</p></div>
+        <div class="feat"><h3>对模型的要求</h3><p>模型需要支持工具调用。要让 AI 看到画面效果，还需要能识别图片的模型。</p></div>
+        <div class="feat"><h3>安全</h3><p>只接受本机连接，并需要随机密钥。AI 只能读写图片和工程文件，不会覆盖已有文件，除非明确要求覆盖。</p></div>
+      </div>
+    </section>
+
+    <section id="keys" aria-labelledby="t-keys">
+      <h2 id="t-keys">常用快捷键</h2>
+      <div class="keys" id="keyList"></div>
+      <p class="note">在程序里按 <kbd>F1</kbd> 可以查看完整列表。</p>
+    </section>
+
+    <section id="start" aria-labelledby="t-start">
+      <h2 id="t-start">开始使用</h2>
+      <div class="steps">
+        <div class="step"><h3>解压</h3><p>把 <span class="fmt">PixelWorks-v2.7.1-win-x64.zip</span> 解压到任意文件夹，解压后约 360 MB。</p></div>
+        <div class="step"><h3>运行</h3><p>双击文件夹里的 <span class="fmt">PixelWorks.exe</span>。不需要安装，也不会写入注册表。</p></div>
+        <div class="step"><h3>首次提示</h3><p>程序没有数字签名，Windows 可能提示「已保护你的电脑」。点「更多信息」，再点「仍要运行」。</p></div>
+      </div>
+      <div class="feat"><h3>暂不支持</h3>
+        <div class="missing"><span>帧动画与 GIF 导出</span><span>TIFF</span><span>PSD 中的调整图层、可编辑文字和形状</span><span>数位板压感未经实测</span></div>
+      </div>
+    </section>
+
+    <footer>像素工坊 PixelWorks 2.7.1（原名 PixelForge）· 基于 Electron 构建 · PSD 读写使用开源库 ag-psd（MIT）</footer>
+  </main>
+</div>
+
+<script>
+  const ICON = {
+    move: '<path d="M12 2v20M2 12h20M12 2 9 5M12 2l3 3M12 22l-3-3M12 22l3-3M2 12l3-3M2 12l3 3M22 12l-3-3M22 12l-3 3"/>',
+    marquee: '<rect x="4" y="5" width="16" height="14" stroke-dasharray="3 2.4"/>',
+    lasso: '<path d="M6 16C2 13 3 6 11 5s11 3 9 8-9 5-12 4"/><path d="M8 17c-1 2 0 4 2 4"/>',
+    wand: '<path d="m4 20 11-11"/><path d="m14 10 2 2"/><path d="M17 3v3M15.5 4.5h3M20 8v2M19 9h2M12 4v1.5"/>',
+    crop: '<path d="M6 2v16h16M2 6h16v16"/>',
+    eyedropper: '<path d="m14 7 3 3M5 19l1-4 9-9 3 3-9 9-4 1Z"/><path d="m15 5 2-2a2 2 0 0 1 3 3l-2 2"/>',
+    heal: '<rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M11 11h.01M13 13h.01M11 13h.01M13 11h.01"/>',
+    clone: '<path d="M9 3h6v4l-1 5h-4L9 7Z"/><path d="M4 15h16v3H4zM6 21h12"/>',
+    history: '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v4h4"/><path d="M12 8v4l3 2"/>',
+    brush: '<path d="m19 3 2 2-9 10-2-2 9-10Z"/><path d="M9 14c-3 0-4 2-4 4 0 1-1 2-3 3 4 1 9 0 9-4"/>',
+    eraser: '<path d="m15 3 6 6-10 10H6l-3-3 12-13ZM8 10l6 6M11 19h10"/>',
+    gradient: '<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 4v16M10.5 4v16" opacity=".8"/><path d="M14 4v16" opacity=".5"/><path d="M17.5 4v16" opacity=".25"/>',
+    blur: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z"/>',
+    dodge: '<circle cx="9" cy="9" r="5"/><path d="m13 13 8 8"/>',
+    pen: '<path d="M12 3 6 13l3 6h6l3-6-6-10Z"/><path d="M12 3v8"/><circle cx="12" cy="12.5" r="1.5"/><path d="M8 21h8"/>',
+    text: '<path d="M5 5h14M12 5v15M9 20h6"/>',
+    shape: '<rect x="3" y="3" width="11" height="11"/><circle cx="16" cy="16" r="5"/>',
+    hand: '<path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 11V4a1.5 1.5 0 0 1 3 0v7M14 11V5.5a1.5 1.5 0 0 1 3 0V12M17 12V9.5a1.5 1.5 0 0 1 3 0V15c0 4-3 7-7 7h-1c-3 0-4.5-1.5-6-4l-2.5-4.5a1.5 1.5 0 0 1 2.6-1.5L8 14"/>',
+    zoom: '<circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6M7 10h6M10 7v6"/>',
+  };
+  const GROUPS = [
+    ['选择', [['move', '移动', 'V'], ['marquee', '选框', 'M'], ['lasso', '套索 · 多边形套索', 'L'], ['wand', '魔棒 · 快速选择', 'W'], ['crop', '裁剪', 'C']]],
+    ['修复', [['heal', '污点修复 · 修复画笔 · 修补 · 红眼', 'J'], ['clone', '仿制图章', 'S'], ['history', '历史记录画笔', 'Y'], ['eyedropper', '吸管 · 标尺', 'I']]],
+    ['绘画', [['brush', '画笔 · 铅笔', 'B'], ['eraser', '橡皮擦 · 背景橡皮擦 · 魔术橡皮擦', 'E'], ['gradient', '渐变 · 油漆桶', 'G']]],
+    ['修饰', [['blur', '模糊 · 锐化 · 涂抹', 'R'], ['dodge', '减淡 · 加深 · 海绵', 'O']]],
+    ['矢量与文字', [['pen', '钢笔 · 添加/删除锚点 · 转换点', 'P'], ['move', '路径选择 · 直接选择', 'A'], ['text', '文字', 'T'], ['shape', '形状（9 种）', 'U']]],
+    ['视图', [['hand', '抓手 · 旋转视图', 'H'], ['zoom', '缩放', 'Z']]],
+  ];
+  const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
+  document.getElementById('toolGrid').innerHTML = GROUPS.map(([g, tools]) =>
+    `<div class="group"><h3>${g}</h3>${tools.map(([k, n, key]) => `<div class="tool">${svg(k)}<span>${n}</span><kbd>${key}</kbd></div>`).join('')}</div>`).join('');
+  document.getElementById('mockTools').innerHTML = ['move', 'marquee', 'lasso', 'wand', 'crop', 'brush', 'eraser', 'gradient', 'pen', 'text', 'shape', 'zoom']
+    .map(k => `<span class="${k === 'brush' ? 'act' : ''}">${svg(k)}</span>`).join('');
+  const KEYS = [
+    ['撤销 / 重做', ['Ctrl+Z', 'Ctrl+Shift+Z']], ['存储 / 存储为', ['Ctrl+S', 'Ctrl+Shift+S']], ['自由变换', ['Ctrl+T']], ['通过拷贝的图层', ['Ctrl+J']],
+    ['图层编组', ['Ctrl+G']], ['曲线 / 色阶', ['Ctrl+M', 'Ctrl+L']], ['液化', ['Ctrl+Shift+X']], ['内容识别填充', ['Shift+Backspace']],
+    ['画笔大小', ['[', ']']], ['快速蒙版', ['Q']], ['临时抓手', ['空格+拖动']], ['缩放视图', ['Ctrl+滚轮']],
+    ['取消选择 / 反选', ['Ctrl+D', 'Ctrl+Shift+I']], ['选择所有图层', ['Ctrl+Alt+A']], ['打印', ['Ctrl+P']],
+  ];
+  document.getElementById('keyList').innerHTML = KEYS.map(([n, ks]) =>
+    `<div class="key"><span>${n}</span><span class="combo">${ks.map(k => k.split('+').map(p => `<kbd>${p}</kbd>`).join('')).join('<span style="color:var(--muted)">/</span>')}</span></div>`).join('');
+</script>

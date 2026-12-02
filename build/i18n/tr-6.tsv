@@ -1,0 +1,15 @@
+# v2.3 可编辑的形状图层
+不新建图层时，形状直接画成像素	不新增圖層時，形狀直接繪製成像素	Without a new layer, shapes are drawn as pixels
+个文字/形状/样式图层已栅格化	個文字/形狀/樣式圖層已點陣化	text/shape/style layer(s) rasterized
+位置与大小	位置與尺寸	Position & Size
+双击：编辑形状	按兩下：編輯形狀	Double-click: edit shape
+形状图层	形狀圖層	Shape Layer
+形状图层已栅格化	形狀圖層已點陣化	Shape layer rasterized
+旋转角度	旋轉角度	Rotation
+栅格化形状	點陣化形狀	Rasterize Shape
+画出的形状可再编辑：单击已有形状改颜色和大小，Ctrl+T 缩放旋转	繪製的形狀可再編輯：按一下現有形狀可改顏色和尺寸，Ctrl+T 縮放旋轉	Shapes stay editable: click a shape to change its color and size, Ctrl+T to scale or rotate
+终点 X	終點 X	End X
+终点 Y	終點 Y	End Y
+编辑形状	編輯形狀	Edit Shape
+起点 X	起點 X	Start X
+起点 Y	起點 Y	Start Y

@@ -1,0 +1,11 @@
+# v2.7 旋转视图
+复位视图	重設檢視	Reset View
+拖动旋转画布视图（不改变图像）· Shift：按 15° 吸附 · Esc：复位	拖移旋轉畫布檢視（不改變影像）· Shift：以 15° 為單位 · Esc：重設	Drag to rotate the canvas view (the image is not changed) · Shift: snap to 15° · Esc: reset
+旋转 90°	旋轉 90°	Rotate 90°
+旋转视图	旋轉檢視	Rotate View
+旋转视图工具	旋轉檢視工具	Rotate View Tool
+旋转视图工具　/ 复位视图	旋轉檢視工具　/ 重設檢視	Rotate View Tool / Reset View
+逆时针 15°	逆時針 15°	15° Counterclockwise
+顺时针 15°	順時針 15°	15° Clockwise
+H（再按一次）　Esc	H（再按一次）　Esc	H (press again)　Esc
+新建通道	新增色版	New Channel

@@ -1,0 +1,17 @@
+{
+  "name": "pixelworks",
+  "productName": "PixelWorks",
+  "version": "2.7.1",
+  "description": "像素工坊 PixelWorks — 一款类 Photoshop 的桌面图像编辑器（原名 PixelForge）",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-packager . PixelWorks --platform=win32 --arch=x64 --out=release --overwrite --icon=build/icon.ico --app-copyright=\"像素工坊 PixelWorks\" --win32metadata.ProductName=\"像素工坊 PixelWorks\" --win32metadata.FileDescription=\"像素工坊\" --win32metadata.CompanyName=\"PixelWorks\" --ignore=^/dist --ignore=^/release --ignore=^/\\.claude --ignore=serve.js --ignore=^/build/src --ignore=^/build/i18n --ignore=^/build/test --ignore=^/docs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "ag-psd": "^34.2.3",
+    "electron": "^45.5.0"
+  }
+}

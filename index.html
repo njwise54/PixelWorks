@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>像素工坊</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <nav id="menubar"><div class="brand"><img src="build/icon.svg" alt="" width="16" height="16"> 像素工坊</div></nav>
+  <div id="optionsbar"></div>
+  <div id="main">
+    <aside id="toolbar">
+      <div id="tools"></div>
+      <div id="swatches">
+        <button id="fgSwatch" class="swatch fg" title="设置前景色"></button>
+        <button id="bgSwatch" class="swatch bg" title="设置背景色"></button>
+        <button id="swapColors" class="mini-btn swap" title="切换前景色和背景色 (X)">⇄</button>
+        <button id="resetColors" class="mini-btn reset" title="默认前景色和背景色 (D)">◩</button>
+      </div>
+      <button id="quickMaskBtn" class="tool-btn" title="以快速蒙版模式编辑 (Q)"></button>
+      <input type="color" id="fgPicker" hidden>
+      <input type="color" id="bgPicker" hidden>
+    </aside>
+
+    <section id="center">
+      <div id="tabbar"></div>
+      <div id="viewport">
+        <canvas id="composite"></canvas>
+        <canvas id="overlay"></canvas>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="chFilter" color-interpolation-filters="sRGB"><feColorMatrix id="chMatrix" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter></svg>
+      </div>
+    </section>
+
+    <aside id="panels">
+      <div class="pgroup" id="pgNav">
+        <div class="ptabs"><button data-page="navigator">导航器</button><button data-page="histogram">直方图</button><button data-page="info">信息</button><button data-page="props">属性</button></div>
+        <div class="ppage" data-page="navigator">
+          <canvas id="navCanvas" width="250" height="104"></canvas>
+          <div class="nav-zoom"><button id="navOut">－</button><input type="range" id="navZoom" min="0" max="1000"><button id="navIn">＋</button><span id="navZoomText"></span></div>
+        </div>
+        <div class="ppage" data-page="histogram">
+          <select id="histChannel"><option value="rgb">RGB</option><option value="l">明度</option><option value="r">红</option><option value="g">绿</option><option value="b">蓝</option></select>
+          <canvas id="histCanvas" width="250" height="96"></canvas>
+          <div id="histStats" class="small"></div>
+        </div>
+        <div class="ppage" data-page="info"><div id="infoGrid"></div></div>
+        <div class="ppage" data-page="props"><div id="propsBody"></div></div>
+      </div>
+
+      <div class="pgroup" id="pgColor">
+        <div class="ptabs"><button data-page="color">颜色</button><button data-page="swatches">色板</button></div>
+        <div class="ppage" data-page="color">
+          <div class="color-edit">
+            <label><input type="radio" name="cedit" value="fg" checked>前景</label>
+            <label><input type="radio" name="cedit" value="bg">背景</label>
+            <span id="cPreview"></span>
+            <input id="cHex" maxlength="7" spellcheck="false">
+          </div>
+          <canvas id="svCanvas" width="250" height="84"></canvas>
+          <canvas id="hueCanvas" width="250" height="12"></canvas>
+          <div class="color-fields">
+            <label>H<input type="number" data-c="h" min="0" max="360"></label>
+            <label>S<input type="number" data-c="s" min="0" max="100"></label>
+            <label>B<input type="number" data-c="b" min="0" max="100"></label>
+            <label>R<input type="number" data-c="r" min="0" max="255"></label>
+            <label>G<input type="number" data-c="g" min="0" max="255"></label>
+            <label>B<input type="number" data-c="bb" min="0" max="255"></label>
+          </div>
+        </div>
+        <div class="ppage" data-page="swatches">
+          <div id="palette" class="swatch-grid"></div>
+          <div id="userSwatches" class="swatch-grid"></div>
+          <button id="addSwatch" class="small-btn">＋ 将前景色添加到色板</button>
+        </div>
+      </div>
+
+      <div class="pgroup grow" id="pgLayers">
+        <div class="ptabs"><button data-page="layers">图层</button><button data-page="channels">通道</button><button data-page="paths">路径</button></div>
+        <div class="ppage" data-page="layers">
+          <div class="layer-props">
+            <select id="blendSelect" title="混合模式"></select>
+            <label class="op">不透明度<input type="range" id="layerOpacity" min="0" max="100"><output id="layerOpacityOut"></output></label>
+          </div>
+          <div class="layer-locks">锁定：
+            <button id="lockAlpha" title="锁定透明像素 (/)">▦</button>
+            <button id="lockPos" title="锁定位置">✥</button>
+            <button id="lockAll" title="锁定全部 (Ctrl+/)">🔒</button>
+            <span id="layerTarget"></span>
+          </div>
+          <ul id="layerList"></ul>
+          <div id="alignStrip" hidden></div>
+          <div class="panel-btns">
+            <button data-act="fx" title="添加图层样式">fx</button>
+            <button data-act="addMask" title="添加图层蒙版（有选区时按选区）">◐</button>
+            <button data-act="adj" title="新建调整图层">◑</button>
+            <button data-act="group" title="图层编组 (Ctrl+G)">📁</button>
+            <button data-act="clip" title="创建/释放剪贴蒙版 (Ctrl+Alt+G)">↳</button>
+            <button data-act="newLayer" title="新建图层 (Ctrl+Shift+Alt+N)">＋</button>
+            <button data-act="dupLayer" title="复制图层">⧉</button>
+            <button data-act="mergeDown" title="向下合并 (Ctrl+E)">⤓</button>
+            <button data-act="delLayer" title="删除图层">🗑</button>
+          </div>
+        </div>
+        <div class="ppage" data-page="channels">
+          <ul id="channelList"></ul>
+          <div class="panel-btns">
+            <button data-cact="load" title="将通道作为选区载入（Ctrl+单击通道也可以）">◌</button>
+            <button data-cact="save" title="将选区存储为通道">◙</button>
+            <button data-cact="new" title="新建 Alpha 通道">＋</button>
+            <button data-cact="del" title="删除通道">🗑</button>
+          </div>
+        </div>
+        <div class="ppage" data-page="paths">
+          <ul id="pathList"></ul>
+          <div class="panel-btns">
+            <button data-pact="fill" title="用前景色填充路径">●</button>
+            <button data-pact="stroke" title="用画笔描边路径">○</button>
+            <button data-pact="sel" title="将路径作为选区载入 (Ctrl+Enter)">◌</button>
+            <button data-pact="fromSel" title="从选区生成工作路径">⇢</button>
+            <button data-pact="new" title="新建路径">＋</button>
+            <button data-pact="del" title="删除路径">🗑</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pgroup" id="pgHistory">        <div class="ptabs"><button data-page="history">历史记录</button><button data-page="actions">动作</button></div>
+        <div class="ppage" data-page="history"><ul id="historyList"></ul><div class="panel-btns"><button id="snapBtn" title="创建新快照">📷 创建快照</button></div></div>
+        <div class="ppage" data-page="actions">
+          <ul id="actionList"></ul>
+          <div class="panel-btns">
+            <button data-aact="stop" title="停止录制">■</button>
+            <button data-aact="record" title="开始录制到选中的动作">●</button>
+            <button data-aact="play" title="播放选中的动作">▶</button>
+            <button data-aact="new" title="新建动作并开始录制">＋</button>
+            <button data-aact="del" title="删除动作">🗑</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <footer id="statusbar">
+    <span id="stZoom"></span><span id="stSize"></span><span id="stPos"></span><span id="stSel"></span><span id="stMode"></span><span id="stAI" title="连接 AI"></span><span id="stHint"></span>
+  </footer>
+</div>
+
+<div id="flyout" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast"></div>
+<input type="file" id="fileInput" hidden>
+<script src="js/log.js"></script>
+<script src="js/i18n-data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/core.js"></script>
+<script src="js/patchmatch.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/shapes.js"></script>
+<script src="js/pathtools.js"></script>
+<script src="lib/ag-psd.js"></script>
+<script src="js/io.js"></script>
+<script src="js/arrange.js"></script>
+<script src="js/mcp.js"></script>
+<script src="js/basics.js"></script>
+<script src="js/basics2.js"></script>
+<script src="js/dock.js"></script>
+<script src="js/panels2.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

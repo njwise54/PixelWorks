@@ -1,0 +1,31 @@
+# v2.6 通道、属性面板
+Ctrl+单击：载入为选区	Ctrl+按一下：載入為選取範圍	Ctrl+click: load as selection
+双击名称：重命名	按兩下名稱：重新命名	Double-click the name: rename
+停用	停用	Disable
+启用	啟用	Enable
+像素图层	像素圖層	Pixel layer
+删除通道	刪除色版	Delete Channel
+只能删除 Alpha 通道	只能刪除 Alpha 色版	Only Alpha channels can be deleted
+图层是空的	圖層是空的	The layer is empty
+外观	外觀	Appearance
+字符	字元	Character
+宽	寬	W
+高	高	H
+尺寸	尺寸	Size
+将选区存储为通道	將選取範圍儲存為色版	Save selection as channel
+将通道作为选区载入（Ctrl+单击通道也可以）	載入色版為選取範圍（也可以 Ctrl+按一下色版）	Load channel as selection (or Ctrl+click a channel)
+属性	內容	Properties
+按选区添加蒙版	依選取範圍增加遮色片	Add mask from selection
+新建 Alpha 通道	建立新 Alpha 色版	New Alpha channel
+显示/隐藏	顯示/隱藏	Show/Hide
+查看 RGB / 红 / 绿 / 蓝 通道	檢視 RGB / 紅 / 綠 / 藍 色版	View RGB / Red / Green / Blue channel
+没有选区	沒有選取範圍	No selection
+添加蒙版	增加遮色片	Add mask
+编辑形状…	編輯形狀…	Edit Shape…
+编辑文字…	編輯文字…	Edit Text…
+编辑调整…	編輯調整…	Edit Adjustment…
+蒙版	遮色片	Mask
+路径选择 / 直接选择工具	路徑選取 / 直接選取工具	Path Selection / Direct Selection Tool
+选区已存储为通道	選取範圍已儲存為色版	Selection saved as a channel
+通道视图只用于查看，绘画和调整仍作用于全部颜色	色版檢視僅供查看，繪圖和調整仍作用於全部顏色	Channel view is for viewing only; painting and adjustments still affect all colors
+重命名通道	重新命名色版	Rename Channel

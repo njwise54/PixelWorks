@@ -1,0 +1,9 @@
+# 多语言功能本身用到的文字
+语言 / Language	語言 / Language	Language
+稍后	稍後	Later
+立即重新载入界面	立即重新載入介面	Reload Now
+有未存储的文档，请先存储，然后重新启动程序，新语言就会生效。	有未儲存的文件，請先儲存，然後重新啟動程式，新語言就會生效。	There are unsaved documents. Save them, then restart the app to use the new language.
+重新载入后生效，当前打开的文档会被关闭。	重新載入後生效，目前開啟的文件會被關閉。	Takes effect after reloading; open documents will be closed.
+路径未授权	路徑未授權	Path not authorized
+单击：编辑图层　Ctrl+单击：载入选区	按一下：編輯圖層　Ctrl+按一下：載入選取範圍	Click: edit layer   Ctrl+click: load as selection
+单击	按一下	Click

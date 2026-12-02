@@ -1,0 +1,453 @@
+# 简体	繁體（台湾 Photoshop 用语）	English
+% - 像素工坊	% - 像素工坊	% - PixelWorks
+11×11 平均	11×11 平均	11×11 Average
+1:1 方形	1:1 正方形	1:1 Square
+31×31 平均	31×31 平均	31×31 Average
+3×3 平均	3×3 平均	3×3 Average
+50% 灰色	50% 灰色	50% Gray
+5×5 平均	5×5 平均	5×5 Average
+AI 操作记录	AI 操作記錄	AI Activity
+AI 操作记录…	AI 操作記錄…	AI Activity…
+AI 连接已关闭	AI 連線已關閉	AI connection off
+AI 连接已开启	AI 連線已開啟	AI connection on
+AI：修改图层	AI：修改圖層	AI: Modify Layer
+AI：删除像素	AI：刪除像素	AI: Delete Pixels
+AI：变换	AI：變形	AI: Transform
+AI：命名图层组	AI：命名圖層群組	AI: Name Group
+AI：图像大小	AI：影像尺寸	AI: Image Size
+AI：图层样式	AI：圖層樣式	AI: Layer Style
+AI：填充	AI：填滿	AI: Fill
+AI：擦除	AI：擦除	AI: Erase
+AI：文字	AI：文字	AI: Text
+AI：新建	AI：新增	AI: New
+AI：旋转画布	AI：旋轉版面	AI: Rotate Canvas
+AI：渐变填充	AI：漸層填滿	AI: Gradient Fill
+AI：画布大小	AI：版面尺寸	AI: Canvas Size
+AI：画笔	AI：筆刷	AI: Brush
+AI：移动	AI：移動	AI: Move
+AI：编辑文字	AI：編輯文字	AI: Edit Text
+AI：置入图像	AI：置入影像	AI: Place Image
+AI：裁切	AI：修剪	AI: Trim
+AI：裁剪	AI：裁切	AI: Crop
+AI：调整图层	AI：調整圖層	AI: Adjustment Layer
+Alt+单击 设为背景色	Alt+按一下 設為背景色	Alt+click to set background color
+Alt+单击设置源点	Alt+按一下設定來源	Alt+click to set the source point
+Alt+单击（图章）	Alt+按一下（印章）	Alt+click (Stamp)
+Alt+拖动复制 · Shift 约束方向 · 方向键微移	Alt+拖移複製 · Shift 限制方向 · 方向鍵微調	Alt+drag to duplicate · Shift to constrain · Arrow keys to nudge
+Claude Code：在终端运行	Claude Code：在終端機執行	Claude Code: run in a terminal
+Claude 桌面版	Claude 桌面版	Claude Desktop
+Ctrl+单击图层缩略图	Ctrl+按一下圖層縮圖	Ctrl+click the layer thumbnail
+Ctrl+单击：删除	Ctrl+按一下：刪除	Ctrl+click: delete
+GB，语言	GB，語言	GB, language
+JPEG 品质	JPEG 品質	JPEG quality
+JPEG（文件小）	JPEG（檔案小）	JPEG (smaller file)
+PSD 模块未加载	PSD 模組未載入	PSD module not loaded
+SVG 只能导出钢笔路径，而这个文档没有路径。导出图片请用 png/jpg。	SVG 只能匯出筆型路徑，而這個文件沒有路徑。匯出圖片請用 png/jpg。	SVG can only export pen paths, and this document has none. Use png/jpg to export images.
+Shift / Alt（选区）	Shift / Alt（選取範圍）	Shift / Alt (selection)
+Shift 等比 · Alt 以中心缩放 · 框外拖动旋转	Shift 等比例 · Alt 以中心縮放 · 框外拖移旋轉	Shift: proportional · Alt: from center · Drag outside to rotate
+USM 锐化	遮色片銳利化調整	Unsharp Mask
+USM 锐化…	遮色片銳利化調整…	Unsharp Mask…
+x，窗口	x，視窗	x, window
+°　长度:	°　長度:	°   Length:
+·　F1 快捷键	·　F1 快速鍵	·   F1 Shortcuts
+—— 最近的日志 ——	—— 最近的記錄 ——	—— Recent log ——
+○ AI 待连接	○ AI 等待連線	○ AI waiting
+● AI 已连接	● AI 已連線	● AI connected
+● AI 正在操作	● AI 正在操作	● AI working
+● 快速蒙版	● 快速遮色片	● Quick Mask
+● 正在录制动作「	● 正在錄製動作「	● Recording action "
+● 编辑图层蒙版	● 編輯圖層遮色片	● Editing layer mask
+✓ 提交	✓ 確認	✓ Commit
+✕ 取消	✕ 取消	✕ Cancel
+。灰白棋盘格表示透明区域	。灰白棋盤格表示透明區域	. The gray checkerboard shows transparent areas
+。红色虚线是当前选区	。紅色虛線是目前的選取範圍	. The red dashed line is the current selection
+「把 D:\照片 里的所有图片统一调亮，缩到 1080 宽，导出成 JPG 到 D:\照片\输出」	「把 D:\照片 裡的所有圖片統一調亮，縮到 1080 寬，匯出成 JPG 到 D:\照片\輸出」	"Brighten every image in D:\Photos, resize to 1080 wide and export as JPG to D:\Photos\Output"
+「新建一张 1080×1080 的图，深蓝色渐变背景，中间写白色大标题	「新增一張 1080×1080 的圖，深藍色漸層背景，中間寫白色大標題	"Create a 1080×1080 image with a dark blue gradient background and a big white title in the middle:
+「看一下像素工坊里当前的图，把整体调暖一点，再加一个暗角」	「看一下像素工坊裡目前的圖，把整體調暖一點，再加一個暗角」	"Look at the current image in PixelWorks, make it a little warmer and add a vignette"
+」。可用：	」。可用：	". Available:
+」。打开的文档：	」。開啟的文件：	". Open documents:
+」。现有图层：	」。現有圖層：	". Layers:
+」不是文字图层（可能已经栅格化）	」不是文字圖層（可能已經點陣化）	" is not a text layer (it may have been rasterized)
+」播放完毕	」播放完畢	" finished playing
+」是	」是	" is
+」有未存储的修改。请先 save_document，或传 discard_changes: true 放弃修改。	」有未儲存的修改。請先 save_document，或傳 discard_changes: true 放棄修改。	" has unsaved changes. Call save_document first, or pass discard_changes: true to discard them.
+」的更改？	」的變更？	"?
+」：图层可能被隐藏或锁定	」：圖層可能被隱藏或鎖定	": the layer may be hidden or locked
+」：它可能是图层组、被隐藏或被锁定。	」：它可能是圖層群組、被隱藏或被鎖定。	": it may be a group, hidden or locked.
+一键连接	一鍵連線	Connect
+三角形	三角形	Triangle
+上	上	Top
+上一步操作无法渐隐	上一步操作無法淡化	The last operation can't be faded
+上下拖动调整面板高度	上下拖移調整面板高度	Drag up or down to resize panels
+上次滤镜	上次濾鏡	Last Filter
+上次滤镜：	上次濾鏡：	Last filter:
+下	下	Bottom
+下方没有图层可合并	下方沒有圖層可合併	No layer below to merge with
+不受约束	不受限制	Unconstrained
+不存储	不儲存	Don't Save
+不支持的格式：	不支援的格式：	Unsupported format:
+不透明度	不透明度	Opacity
+与图像相同	與影像相同	Same as image
+与选区交叉	與選取範圍相交	Intersect with Selection
+与选区交叉 (Shift+Alt)	與選取範圍相交 (Shift+Alt)	Intersect with Selection (Shift+Alt)
+丢弃	捨棄	Discard
+两次立方（平滑）	環迴增值法（平滑）	Bicubic (smooth)
+两次线性	縱橫增值法	Bilinear
+个	個
+个图层	個圖層	layers
+个图层编组	個圖層群組	layers grouped
+个图层，历史	個圖層，步驟記錄	layers, history
+个图层，首尾两个保持不动）	個圖層，首尾兩個保持不動）	layers; the first and last stay in place)
+个子路径）	個子路徑）	subpaths)
+个尺寸	個尺寸	sizes
+个文字/样式图层已栅格化	個文字/樣式圖層已點陣化	text/style layers were rasterized
+个文档，请记得存储	個文件，請記得儲存	documents — remember to save them
+个未存储的文档。是否恢复？	個未儲存的文件。要復原嗎？	unsaved documents. Restore them?
+个调整/形状图层暂不支持，已跳过	個調整/形狀圖層暫不支援，已略過	adjustment/shape layers are not supported yet and were skipped
+个调整图层未写入图层（合成图已包含其效果）	個調整圖層未寫入圖層（合成影像已包含其效果）	adjustment layers were not written as layers (their effect is in the composite)
+个锁定的图层未移动	個鎖定的圖層未移動	locked layers were not moved
+个；当前	個；目前	; current
+中	中	Middle
+中心 X	中心 X	Center X
+中心 Y	中心 Y	Center Y
+中心大小	中心大小	Center size
+中间值	中間值	Median
+中间值（减少杂色）	中間值（減少雜訊）	Median (Reduce Noise)
+中间值（减少杂色）…	中間值（減少雜訊）…	Median (Reduce Noise)…
+中间调	中間調	Midtones
+中间调 (×100)	中間調 (×100)	Midtones (×100)
+为 1x	為 1x	is 1x
+云彩	雲狀效果	Clouds
+云彩…	雲狀效果…	Clouds…
+交换颜色 / 默认黑白	交換顏色 / 預設黑白	Swap colors / Default black & white
+亮度	亮度	Brightness
+亮度/对比度	亮度/對比	Brightness/Contrast
+亮度/对比度…	亮度/對比…	Brightness/Contrast…
+仅导出可见图层	僅匯出可見圖層	Visible layers only
+仅当前图层	僅目前圖層	Current layer only
+从剪贴板新建	從剪貼簿新增	New from Clipboard
+从路径建立选区	從路徑建立選取範圍	Make Selection from Path
+从选区中减去	從選取範圍中減去	Subtract from Selection
+从选区减去	從選取範圍減去	Subtract from Selection
+从选区减去 (Alt)	從選取範圍減去 (Alt)	Subtract from Selection (Alt)
+从选区建立工作路径	從選取範圍建立工作路徑	Make Work Path from Selection
+从选区建立工作路径」	從選取範圍建立工作路徑」	Make Work Path from Selection"
+从选区生成	從選取範圍產生	From Selection
+从选区生成工作路径	從選取範圍產生工作路徑	Make Work Path from Selection
+从选区生成路径	從選取範圍產生路徑	Path from Selection
+以当前尺寸	以目前尺寸	at current size
+以快速蒙版模式编辑 (Q)	以快速遮色片模式編輯 (Q)	Edit in Quick Mask Mode (Q)
+任意角度…	任意角度…	Arbitrary…
+仿制图章工具	仿製印章工具	Clone Stamp Tool
+仿宋	仿宋	FangSong
+位移	位移	Offset
+位移 (×0.001)	位移 (×0.001)	Offset (×0.001)
+位移…	位移…	Offset…
+位置	位置	Position
+位置 (px)	位置 (px)	Position (px)
+位置 X	位置 X	Position X
+位置 Y	位置 Y	Position Y
+使用前一图层创建剪贴蒙版	使用上一個圖層建立剪裁遮色片	Use Previous Layer to Create Clipping Mask
+保持明度	保持明度	Preserve Luminosity
+保留明度	保留明度	Preserve Luminosity
+保留透明区域	保留透明區域	Preserve Transparency
+信息	資訊	Info
+修改	修改	Modify
+修改调整图层	修改調整圖層	Edit Adjustment Layer
+修改选区	修改選取範圍	Modify Selection
+倾斜	傾斜	Skew
+停止录制	停止錄製	Stop Recording
+停用/启用	停用/啟用	Disable/Enable
+停用图层蒙版	停用圖層遮色片	Disable Layer Mask
+停靠到右侧	停駐到右側	Dock to the right
+像素	像素	Pixels
+像素化	像素	Pixelate
+像素工坊	像素工坊	PixelWorks
+像素工坊 PixelWorks 2.7.1（原名 PixelForge）— 一款用 Web 技术实现的类 Photoshop 桌面图像编辑器。	像素工坊 PixelWorks 2.7.1（原名 PixelForge）— 一款用 Web 技術實作的類 Photoshop 桌面影像編輯器。	PixelWorks 2.7.1 (formerly PixelForge) — a Photoshop-like desktop image editor built with web technology.
+像素工坊 PixelWorks 问题报告	像素工坊 PixelWorks 問題報告	PixelWorks problem report
+像素工坊上次没有正常关闭，发现	像素工坊上次沒有正常關閉，發現	PixelWorks did not close properly last time. Found
+像素工坊工程	像素工坊專案	PixelWorks Project
+像素工坊工程 (*.pfp)	像素工坊專案 (*.pfp)	PixelWorks Project (*.pfp)
+像素网格	像素格點	Pixel Grid
+允许 AI 操作像素工坊	允許 AI 操作像素工坊	Allow AI to control PixelWorks
+光效：暗角…	光源效果：暗角…	Light: Vignette…
+全屏	全螢幕	Full Screen
+全选	全部	Select All
+全部	全部	All
+全部恢复	全部復原	Restore All
+全部路径（	全部路徑（	All paths (
+全高清 1920×1080	Full HD 1920×1080	Full HD 1920×1080
+关	關	off
+关于像素工坊	關於像素工坊	About PixelWorks
+关闭	關閉	Close
+关闭 (Ctrl+W)	關閉 (Ctrl+W)	Close (Ctrl+W)
+关闭全部	全部關閉	Close All
+关闭（可在「窗口」菜单里重新打开）	關閉（可在「視窗」選單裡重新開啟）	Close (reopen it from the Window menu)
+其它	其他	Other
+内发光	內光暈	Inner Glow
+内容	內容	Contents
+内容识别	內容感知	Content-Aware
+内容识别填充	內容感知填滿	Content-Aware Fill
+内容识别填充只能用于图层像素	內容感知填滿只能用於圖層像素	Content-Aware Fill only works on layer pixels
+内容识别填充失败	內容感知填滿失敗	Content-Aware Fill failed
+内容识别填充失败：	內容感知填滿失敗：	Content-Aware Fill failed:
+内容识别填充完成（	內容感知填滿完成（	Content-Aware Fill done (
+内容识别填充（有选区时）	內容感知填滿（有選取範圍時）	Content-Aware Fill (with a selection)
+内径	內徑	Inner radius
+内部	內部	Inside
+内阴影	內陰影	Inner Shadow
+冷却滤镜 (80)	冷色濾鏡 (80)	Cooling Filter (80)
+减淡工具	加亮工具	Dodge Tool
+分布	均分	Distribute
+分布至少需要 3 个图层	均分至少需要 3 個圖層	Distributing needs at least 3 layers
+分布至少需要 3 个图层：在图层面板中按住 Ctrl 或 Shift 单击来多选	均分至少需要 3 個圖層：在圖層面板中按住 Ctrl 或 Shift 按一下來多選	Distributing needs at least 3 layers: Ctrl- or Shift-click in the Layers panel to select several
+分辨率	解析度	Resolution
+分钟	分鐘	min
+切换前景色和背景色 (X)	切換前景色和背景色 (X)	Switch Foreground and Background Colors (X)
+切换文档	切換文件	Switch Document
+创建/释放剪贴蒙版	建立/釋放剪裁遮色片	Create/Release Clipping Mask
+创建/释放剪贴蒙版 (Ctrl+Alt+G)	建立/釋放剪裁遮色片 (Ctrl+Alt+G)	Create/Release Clipping Mask (Ctrl+Alt+G)
+创建剪贴蒙版	建立剪裁遮色片	Create Clipping Mask
+删除	刪除	Delete
+删除动作	刪除動作	Delete Action
+删除图层	刪除圖層	Delete Layer
+删除图层组	刪除圖層群組	Delete Group
+删除图层蒙版	刪除圖層遮色片	Delete Layer Mask
+删除此步骤	刪除此步驟	Delete this step
+删除路径	刪除路徑	Delete Path
+删除锚点	刪除錨點	Delete Anchor Point
+前景	前景	Foreground
+前景色	前景色	Foreground Color
+前景色 → 背景色	前景色 → 背景色	Foreground → Background
+前景色到背景色	前景到背景	Foreground to Background
+前景色到透明	前景到透明	Foreground to Transparent
+前移一层	向前移一層	Bring Forward
+剪切	剪下	Cut
+剪贴板	剪貼簿	Clipboard
+剪贴板中没有图像	剪貼簿中沒有影像	There is no image on the clipboard
+加深工具	加深工具	Burn Tool
+加温滤镜 (85)	暖色濾鏡 (85)	Warming Filter (85)
+加粗	粗體	Bold
+加色	加色	Additive
+动作	動作	Actions
+动作「	動作「	Action "
+动作名称	動作名稱	Action name
+动作执行出错	動作執行出錯	The action failed
+动感模糊	動態模糊	Motion Blur
+动感模糊…	動態模糊…	Motion Blur…
+包含图层样式和蒙版	包含圖層樣式和遮色片	Include layer styles and masks
+包含的尺寸（px）	包含的尺寸（px）	Sizes to include (px)
+十六进制	十六進位	Hex
+半径	強度	Radius
+单元格大小	儲存格大小	Cell size
+单击放大 · Alt+单击缩小	按一下放大 · Alt+按一下縮小	Click to zoom in · Alt+click to zoom out
+单击新建文字图层；单击已有文字可编辑	按一下新增文字圖層；按一下既有文字可編輯	Click to add a text layer; click existing text to edit it
+单击添加控制点，拖动调整，拖出画布删除	按一下新增控制點，拖移調整，拖出畫面刪除	Click to add a point, drag to adjust, drag out to remove
+单击添加顶点 · 双击/Enter 闭合 · Backspace 撤销顶点 · Esc 取消	按一下新增頂點 · 按兩下/Enter 封閉 · Backspace 刪除頂點 · Esc 取消	Click to add points · Double-click/Enter to close · Backspace removes a point · Esc cancels
+单击：编辑蒙版　Shift+单击：停用/启用　Ctrl+单击：载入选区	按一下：編輯遮色片　Shift+按一下：停用/啟用　Ctrl+按一下：載入選取範圍	Click: edit mask   Shift+click: disable/enable   Ctrl+click: load as selection
+单击：角点 · 拖动：平滑点 · 单击起点闭合 · Ctrl+拖动：调整锚点/手柄 · Alt+单击锚点：转为角点 · Enter 结束	按一下：尖角點 · 拖移：平滑點 · 按一下起點封閉 · Ctrl+拖移：調整錨點/控制把手 · Alt+按一下錨點：轉為尖角點 · Enter 結束	Click: corner point · Drag: smooth point · Click the start to close · Ctrl+drag: adjust points/handles · Alt+click a point: make it a corner · Enter to finish
+单列	單欄	Single Column
+单色	單色	Monochromatic
+单行	單列	Single Row
+历史记录	步驟記錄	History
+历史记录源状态中没有当前图层	步驟記錄來源狀態中沒有目前圖層	The history source state doesn't contain the current layer
+历史记录画笔工具	步驟記錄筆刷工具	History Brush Tool
+压力	壓力	Pressure
+压感	壓力感應	Pressure
+原位粘贴	貼至原位置	Paste in Place
+原始尺寸：	原始尺寸：	Original size:
+原始比例	原始比例	Original Ratio
+去色	去除飽和度	Desaturate
+参考线	參考線	Guides
+双击修改调整	按兩下修改調整	Double-click to edit the adjustment
+双击编辑图层样式	按兩下編輯圖層樣式	Double-click to edit layer style
+双击：编辑文字	按兩下：編輯文字	Double-click: edit text
+双向	雙向	Both
+反向	反轉	Reverse
+反相	負片效果	Invert
+反选	反轉	Inverse
+取向	方向	Orientation
+取样半径	取樣強度	Sample radius
+取样大小	取樣尺寸	Sample Size
+取样点	取樣點	Point Sample
+取样颜色	取樣的顏色	Sampled Colors
+取消	取消	Cancel
+取消 (Esc)	取消 (Esc)	Cancel (Esc)
+取消图层编组	解散圖層群組	Ungroup Layers
+取消选择	取消選取	Deselect
+取消选择图层	取消選取圖層	Deselect Layers
+变亮	變亮	Lighten
+变换	變形	Transform
+变换控件	變形控制項	Transform Controls
+变暗	變暗	Darken
+叠加	覆蓋	Overlay
+另存为 PDF	另存為 PDF	Save as PDF
+只有桌面版像素工坊可以连接 AI。	只有桌面版像素工坊可以連線 AI。	Only the desktop version of PixelWorks can connect to AI.
+只能向下合并到普通像素图层	只能向下合併到一般像素圖層	Can only merge down into a regular pixel layer
+右	右	Right
+右上	右上	Top Right
+右下	右下	Bottom Right
+右下角像素颜色	右下角像素顏色	Bottom Right Pixel Color
+右对齐	靠右對齊	Align Right
+右边	右邊	Right Edges
+右键/长按显示同组工具	右鍵/長按顯示同組工具	Right-click or hold to show related tools
+合并	合併	Merge
+合并可见图层	合併可見圖層	Merge Visible
+合并图层	合併圖層	Merge Layers
+合并拷贝	拷貝合併	Copy Merged
+合并至少需要 2 个图层	合併至少需要 2 個圖層	Merging needs at least 2 layers
+名称	名稱	Name
+后移一层	向後移一層	Send Backward
+向下合并	向下合併	Merge Down
+向下合并 (Ctrl+E)	向下合併 (Ctrl+E)	Merge Down (Ctrl+E)
+向前变形	向前彎曲	Forward Warp
+启用图层蒙版	啟用圖層遮色片	Enable Layer Mask
+吸管·标尺 / 污点修复 / 仿制图章 / 历史画笔	滴管·尺標 / 污點修復 / 仿製印章 / 步驟記錄筆刷	Eyedropper·Ruler / Spot Healing / Clone Stamp / History Brush
+吸管工具	滴管工具	Eyedropper Tool
+周末市集	週末市集	Weekend Market
+品质	品質	Quality
+喷枪颗粒	噴槍顆粒	Airbrush Spray
+图像	影像	Image
+图像压缩	影像壓縮	Image compression
+图像大小	影像尺寸	Image Size
+图像大小…	影像尺寸…	Image Size…
+图像放置	影像位置	Image placement
+图像旋转	影像旋轉	Image Rotation
+图像是空的	影像是空的	The image is empty
+图层	圖層	Layers
+图层…	圖層…	Layer…
+图层「	圖層「	Layer "
+图层不透明度	圖層不透明度	Layer Opacity
+图层为空，无法变换	圖層是空的，無法變形	The layer is empty and can't be transformed
+图层属性	圖層屬性	Layer Properties
+图层属性…	圖層屬性…	Layer Properties…
+图层已锁定	圖層已鎖定	The layer is locked
+图层样式	圖層樣式	Layer Style
+图层样式 —「	圖層樣式 —「	Layer Style — "
+图层组	圖層群組	Group
+图层编组	圖層群組	Group Layers
+图层编组 (Ctrl+G)	圖層群組 (Ctrl+G)	Group Layers (Ctrl+G)
+图层编组 / 取消编组	圖層群組 / 解散群組	Group / Ungroup Layers
+图层蒙版	圖層遮色片	Layer Mask
+图标	圖示	Icon
+图标 512×512	圖示 512×512	Icon 512×512
+图案	圖樣	Pattern
+图案填充	圖樣填滿	Pattern Fill
+图案尺寸过大（最大 2048）	圖樣尺寸過大（最大 2048）	The pattern is too large (max 2048)
+图案（未定义）	圖樣（未定義）	Pattern (not defined)
+圆度	圓度	Roundness
+圆形	圓形	Round
+圆角	圓角	Corner radius
+圆角矩形	圓角矩形	Rounded Rectangle
+在 Cursor 设置的 MCP 页面中启用 pixelworks，或重启 Cursor	在 Cursor 設定的 MCP 頁面中啟用 pixelworks，或重新啟動 Cursor	Enable pixelworks on the MCP page of Cursor's settings, or restart Cursor
+在 VS Code 的 Copilot 智能体模式中刷新工具列表，或重启 VS Code	在 VS Code 的 Copilot 代理程式模式中重新整理工具列表，或重新啟動 VS Code	Refresh the tool list in VS Code's Copilot agent mode, or restart VS Code
+在 Windsurf 的 MCP 设置中刷新，或重启 Windsurf	在 Windsurf 的 MCP 設定中重新整理，或重新啟動 Windsurf	Refresh in Windsurf's MCP settings, or restart Windsurf
+在历史记录面板左侧单击以设置源状态	在步驟記錄面板左側按一下以設定來源狀態	Click the left column of the History panel to set the source state
+在快速蒙版模式下编辑	在快速遮色片模式下編輯	Edit in Quick Mask Mode
+坐标在画布之外	座標在版面之外	The coordinates are outside the canvas
+垂直	垂直	Vertical
+垂直居中	垂直居中	Align Vertical Centers
+垂直居中分布	垂直居中均分	Distribute Vertical Centers
+垂直翻转	垂直翻轉	Flip Vertical
+垂直翻转画布	垂直翻轉版面	Flip Canvas Vertical
+垂直间距	垂直間距	Vertical Spacing
+垂直间距相等	垂直間距相等	Equal Vertical Spacing
+基于	根據	Based on
+填充	填滿	Fill
+填充(前景)	填滿(前景)	Fill (foreground)
+填充…	填滿…	Fill…
+填充到新图层	填滿到新圖層	Fill to New Layer
+填充前景色	填滿前景色	Fill with Foreground
+填充前景色 / 背景色	填滿前景色 / 背景色	Fill with Foreground / Background
+填充屏幕	填滿螢幕	Fill Screen
+填充背景色	填滿背景色	Fill with Background
+填充路径	填滿路徑	Fill Path
+填充颜色	填滿顏色	Fill color
+填满，裁掉多余部分	填滿，裁掉多餘部分	Fill and crop the excess
+复位工作区	重設工作區	Reset Workspace
+复制	拷貝	Copy
+复制 JSON	拷貝 JSON	Copy JSON
+复制…	複製…	Duplicate…
+复制到剪贴板	拷貝到剪貼簿	Copy to Clipboard
+复制命令	拷貝指令	Copy Command
+复制图层	複製圖層	Duplicate Layer
+复制图层组	複製圖層群組	Duplicate Group
+复制失败，请在对话框里手动选中复制	拷貝失敗，請在對話框裡手動選取拷貝	Copy failed — select the text in the dialog and copy it manually
+复制失败，请手动选中复制	拷貝失敗，請手動選取拷貝	Copy failed — select and copy it manually
+复制问题报告…	拷貝問題報告…	Copy Problem Report…
+复制问题报告」发给作者	拷貝問題報告」傳給作者	Copy Problem Report" and send it to the author
+复古照片	復古照片	Vintage Photo
+复古褐色	復古褐色	Vintage Sepia
+外发光	外光暈	Outer Glow
+外部	外部	Outside
+多倍尺寸导出	多倍尺寸匯出	Export at Multiple Scales
+多倍尺寸导出…	多倍尺寸匯出…	Export at Multiple Scales…
+多边形	多邊形	Polygon
+多边形套索工具	多邊形套索工具	Polygonal Lasso Tool
+多选时对齐到	多選時對齊到	Align multiple layers to
+多选时对齐到所选图层	多選時對齊到所選圖層	Align Multiple Layers to Selection of Layers
+多选时对齐到画布	多選時對齊到版面	Align Multiple Layers to Canvas
+大多数软件可以直接粘贴这段 JSON（Cherry Studio：设置 → MCP 服务器 → 添加 → 从 JSON 导入）：	大多數軟體可以直接貼上這段 JSON（Cherry Studio：設定 → MCP 伺服器 → 新增 → 從 JSON 匯入）：	Most apps accept this JSON directly (Cherry Studio: Settings → MCP Servers → Add → Import from JSON):
+大小	大小	Size
+失败	失敗	Failed
+套索工具	套索工具	Lasso Tool
+字体	字體	Font
+字号	字級	Size
+字距	字距	Tracking
+存储	儲存	Save
+存储为	另存新檔	Save As
+存储为…	另存新檔…	Save As…
+存储失败	儲存失敗	Save failed
+存储失败：	儲存失敗：	Save failed:
+存储工程	儲存專案	Save Project
+存储恢复信息的间隔	儲存復原資訊的間隔	Save recovery info every
+存储路径	儲存路徑	Save Path
+存储选区	儲存選取範圍	Save Selection
+存储选区…	儲存選取範圍…	Save Selection…
+宋体	宋體	SimSun
+完全退出 Claude（托盘图标右键退出）后重新打开	完全結束 Claude（系統匣圖示按右鍵結束）後重新開啟	Fully quit Claude (right-click the tray icon → Quit), then reopen it
+完成	完成	Done
+完成路径	完成路徑	Finish Path
+完整放入，留透明边	完整放入，留透明邊	Fit inside with transparent margins
+定义图案	定義圖樣	Define Pattern
+定义图案」	定義圖樣」	Define Pattern"
+定位	錨點	Anchor
+容差	容許度	Tolerance
+宽度	寬度	Width
+宽度 (px)	寬度 (px)	Width (px)
+对所有图层取样	取樣全部圖層	Sample All Layers
+对比度	對比	Contrast
+对称	對稱	Symmetric
+对齐	對齊	Align
+导出	轉存	Export
+导出为	轉存為	Export As
+导出为 PDF	轉存為 PDF	Export as PDF
+导出为 PDF…	轉存為 PDF…	Export as PDF…
+导出为 PSD…	轉存為 PSD…	Export as PSD…
+导出为…	轉存為…	Export As…
+导出图标 (ICO)	轉存圖示 (ICO)	Export Icon (ICO)
+导出图标 (ICO)…	轉存圖示 (ICO)…	Export Icon (ICO)…
+导出选区	轉存選取範圍	Export Selection
+导出选区…	轉存選取範圍…	Export Selection…
+导航器	導覽器	Navigator
+将	將
+将图层导出到文件	將圖層轉存成檔案	Export Layers to Files
+将图层导出到文件…	將圖層轉存成檔案…	Export Layers to Files…
+将路径作为选区载入 (Ctrl+Enter)	將路徑作為選取範圍載入 (Ctrl+Enter)	Load Path as Selection (Ctrl+Enter)
+尺度	比例	Scale
+居中	居中	Center
+居外	外部	Outside
+屏幕：	螢幕：	Screen:
+展开/折叠	展開/收合	Expand/Collapse
+嵌入当前图像作为底图	嵌入目前影像作為底圖	Embed the current image as a background
+工作路径	工作路徑	Work Path
+工具	工具	Tools
+工程文件只能作为文档打开	專案檔只能作為文件開啟	Project files can only be opened as documents
+左	左	Left
+左上	左上	Top Left
+左上角像素颜色	左上角像素顏色	Top Left Pixel Color
+左下	左下	Bottom Left
+左对齐	靠左對齊	Align Left
+左边	左邊	Left Edges
+左键：前景色　右键/Alt：背景色	左鍵：前景色　右鍵/Alt：背景色	Left-click: foreground   Right-click/Alt: background
+差值	差異化	Difference

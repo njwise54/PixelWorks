@@ -1,0 +1,20 @@
+# v2.4 文字增强
+下划线	底線	Underline
+删除线	刪除線	Strikethrough
+竖排	直式	Vertical
+竖排（对齐的左/右对应顶/底）	直式（對齊的左/右對應頂/底）	Vertical (left/right align = top/bottom)
+文本框宽（0 = 不换行）	文字框寬（0 = 不換行）	Text box width (0 = no wrap)
+文本框高	文字框高	Text box height
+变形	彎曲	Warp
+弯曲	彎曲度	Bend
+无	無	None
+扇形	弧形	Arc
+下弧	下弧形	Arc Lower
+上弧	上弧形	Arc Upper
+拱形	拱形	Arch
+凸起	凸出	Bulge
+旗帜	旗形	Flag
+波浪	波形	Wave
+鱼形	魚形	Fish
+增加	上升	Rise
+单击新建点文字；拖出方框新建段落文字；单击已有文字可编辑	按一下新增點文字；拖出方框新增段落文字；按一下現有文字可編輯	Click for point text; drag a box for paragraph text; click existing text to edit

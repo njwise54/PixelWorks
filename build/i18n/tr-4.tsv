@@ -1,0 +1,35 @@
+# v2.1 补齐的基础功能
+ppi（像素不变）	ppi（像素不變）	ppi (pixels unchanged)
+分辨率 (ppi)	解析度 (ppi)	Resolution (ppi)
+分辨率已改为	解析度已改為	Resolution set to
+单位	單位	Units
+历史记录步数	步驟記錄數量	History states
+厘米	公分	Centimeters
+毫米	公釐	Millimeters
+英寸	英吋	Inches
+变换选区	變形選取範圍	Transform Selection
+在要选的东西上涂抹 · Alt 从选区减去	在要選取的物件上塗抹 · Alt 從選取範圍減去	Paint over what you want to select · Alt to subtract
+已恢复到上次存储的版本（可以撤销）	已復原到上次儲存的版本（可以還原）	Reverted to the last saved version (can be undone)
+常规	一般	General
+快速选择工具	快速選取工具	Quick Selection Tool
+恢复	復原	Revert
+恢复失败	復原失敗	Revert failed
+恢复失败：	復原失敗：	Revert failed:
+扩大选取	連續相近色	Grow
+选取相似	相近色彩	Similar
+扭曲：随意拖动四个角	扭曲：隨意拖移四個角	Distort: drag any corner freely
+插值方法	內插補點方法	Interpolation
+斜切	傾斜	Skew
+斜切：拖动边上的手柄平移这条边	傾斜：拖移邊上的控制點平移這條邊	Skew: drag a side handle to slide that edge
+透视	透視	Perspective
+透视：拖动角点，对边的角会对称移动	透視：拖移角點，對邊的角會對稱移動	Perspective: drag a corner; the opposite corner moves symmetrically
+无法读取文件：	無法讀取檔案：	Can't read file:
+标尺和尺寸单位	尺標和尺寸單位	Rulers and size units
+界面	介面	Interface
+界面缩放	介面縮放	UI scale
+这个文档还没有存储为工程或 PSD，无法恢复	這個文件還沒有儲存為專案或 PSD，無法復原	This document hasn't been saved as a project or PSD, so it can't be reverted
+首选项	偏好設定	Preferences
+首选项…	偏好設定…	Preferences…
+首选项已保存	偏好設定已儲存	Preferences saved
+高度	高度	Height
+宽度	寬度	Width
