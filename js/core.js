@@ -132,12 +132,15 @@ function textFont(t) { return `${t.italic ? 'italic ' : ''}${t.bold ? 'bold ' : 
 const TEXT_WARPS = [['none', '无'], ['arc', '扇形'], ['arcLower', '下弧'], ['arcUpper', '上弧'], ['arch', '拱形'], ['bulge', '凸起'],
   ['flag', '旗帜'], ['wave', '波浪'], ['fish', '鱼形'], ['rise', '增加']];
 const isCJKChar = ch => /[⺀-鿿가-힯豈-﫿＀-￯　-〿]/.test(ch);
+const NO_LINE_START = /[，。、；：？！）」』》〉】〕…—·,.;:!?)\]}%]/, NO_LINE_END = /[（「『《〈【〔([{]/;
 function wrapTextLine(c, s, maxW) {   // 段落框自动换行：中日韩字符之间、空格处可断行，太长的英文单词强制断开
   const ch = Array.from(s); if (!(maxW > 0) || !ch.length) return [s];
   const out = []; let start = 0, brk = -1;
   for (let i = 0; i < ch.length; i++) {
     if (i > start && c.measureText(ch.slice(start, i + 1).join('')).width > maxW) {
-      const cut = isCJKChar(ch[i]) || ch[i] === ' ' ? i : brk > start ? brk : i;
+      let cut = isCJKChar(ch[i]) || ch[i] === ' ' ? i : brk > start ? brk : i;
+      // 避头尾：，。、等标点不放行首，（「《等开括号不放行尾——把前一个字一起挪到下一行
+      while (cut - 1 > start && isCJKChar(ch[cut - 1]) && (NO_LINE_START.test(ch[cut] || '') || NO_LINE_END.test(ch[cut - 1]))) cut--;
       out.push(ch.slice(start, cut).join('').replace(/\s+$/, ''));
       start = cut; while (start < ch.length && ch[start] === ' ') start++;
       brk = -1; i = start - 1; continue;

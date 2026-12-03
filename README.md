@@ -4,6 +4,9 @@
 
 <p align="center">一款类 Photoshop 的 Windows 桌面图像编辑器，免安装，支持图层、蒙版、选区、调整、滤镜、钢笔路径和 PSD 读写，还能让 AI 通过 MCP 直接操作。</p>
 
+<p align="center"><img src="docs/images/demo-ai.gif" width="840" alt="AI 通过 MCP 一步步做出一张海报"></p>
+<p align="center"><sub>演示：AI 调用像素工坊的工具，一步步做出一张海报。每一步都记入历史记录，可以撤销，做完的图层也能继续手动修改。</sub></p>
+
 > 原名 PixelForge，v1.7 起改为现名。旧版的设置、最近文件和 `.pfp` 工程文件都可以继续使用。
 
 ## 下载与运行
@@ -13,6 +16,21 @@
 3. 程序没有数字签名，第一次运行时 Windows 可能提示「已保护你的电脑」，点「更多信息」→「仍要运行」。
 
 只支持 64 位 Windows。
+
+## 界面截图
+
+<p align="center"><img src="docs/images/main.png" width="840" alt="主界面：图层、属性面板和历史记录"></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/curves.png" alt="曲线调整，带直方图和实时预览"></td>
+    <td width="50%"><img src="docs/images/text-shapes.png" alt="文字变形、竖排、段落文本框和形状"></td>
+  </tr>
+  <tr>
+    <td align="center">曲线等 23 种调整，拖动时实时预览</td>
+    <td align="center">文字变形、竖排、段落自动换行和形状图层</td>
+  </tr>
+</table>
 
 ## 主要功能
 
@@ -67,6 +85,7 @@ npm run dist       # 打包到 release\PixelWorks-win32-x64
 | `js/mcp.js` · `mcp/` | AI 工具调用的执行端、MCP 桥接程序和工具定义 |
 | `build/` | 程序图标（SVG 源文件与 ICO） |
 | `docs/overview.html` | 功能总览页面 |
+| `docs/images/` | README 里的截图和演示动图 |
 
 ## 暂不支持
 
