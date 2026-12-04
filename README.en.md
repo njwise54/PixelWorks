@@ -91,7 +91,11 @@ npm run dist       # build into release\PixelWorks-win32-x64
 
 Frame animation and GIF export, TIFF, 16-bit color and CMYK, editable text and adjustment layers inside PSD files (they are rasterized or flattened to their effect when saving as PSD).
 
-## Background
+## About this project
+
+The author is not a programmer. All of PixelWorks' code was written by AI (Anthropic's Claude); the author decided what to build, designed the features and interface, tested each one and reported the problems.
+
+The project is an experiment: how far can someone who can't code take a complex desktop app with AI's help? Today it has 39 tools, 23 adjustments, 32 filters, PSD support, three interface languages — and it lets AI assistants control it in turn.
 
 PixelWorks was formerly called PixelForge (renamed in v1.7). Old settings, recent files and `.pfp` projects keep working.
 

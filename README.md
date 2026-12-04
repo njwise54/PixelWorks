@@ -95,6 +95,12 @@ npm run dist       # 打包到 release\PixelWorks-win32-x64
 
 帧动画与 GIF 导出、TIFF、16 位色深与 CMYK、PSD 中的可编辑文字和调整图层（存为 PSD 时会栅格化或只保留效果）。
 
+## 关于这个项目
+
+作者不是程序员。像素工坊的全部代码都由 AI（Anthropic 的 Claude）编写，作者负责提需求、决定功能和界面、逐项试用并反馈问题。
+
+做这个项目，是想看看一个不会写代码的人借助 AI，能把一个复杂的桌面软件做到什么程度。现在它有 39 个工具、23 种调整、32 种滤镜，能读写 PSD，有三种界面语言，还能反过来让 AI 直接操作它。
+
 ## 许可
 
 [MIT](LICENSE)。PSD 读写使用 [ag-psd](https://github.com/Agamnentzar/ag-psd)（MIT，版权声明见 [lib/ag-psd.LICENSE](lib/ag-psd.LICENSE)）。
