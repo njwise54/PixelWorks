@@ -4,6 +4,10 @@
 
 <p align="center">一款类 Photoshop 的 Windows 桌面图像编辑器，免安装，支持图层、蒙版、选区、调整、滤镜、钢笔路径和 PSD 读写，还能让 AI 通过 MCP 直接操作。</p>
 
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
+<p align="center"><sub>A free, portable Photoshop-style image editor for Windows that AI assistants can drive through MCP. The app has a full English interface. <a href="README.en.md">Read the English README →</a></sub></p>
+
 <p align="center"><img src="docs/images/demo-ai.gif" width="840" alt="AI 通过 MCP 一步步做出一张海报"></p>
 <p align="center"><sub>演示：AI 调用像素工坊的工具，一步步做出一张海报。每一步都记入历史记录，可以撤销，做完的图层也能继续手动修改。</sub></p>
 
