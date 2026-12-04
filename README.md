@@ -15,7 +15,7 @@
 
 ## 下载与运行
 
-1. 下载 `PixelWorks-v*-win-x64.zip` 并解压到任意文件夹。
+1. 前往 [Releases](https://github.com/njwise54/PixelWorks/releases) 下载最新的 `PixelWorks-v*-win-x64.zip`，解压到任意文件夹。
 2. 双击 `PixelWorks.exe`。不需要安装，也不写注册表。
 3. 程序没有数字签名，第一次运行时 Windows 可能提示「已保护你的电脑」，点「更多信息」→「仍要运行」。
 
